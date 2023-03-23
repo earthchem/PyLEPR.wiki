@@ -12,10 +12,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 ! Occurrences
 |-
 | Amphibole
-| 517
+| 556
 | amph
 | Amphibole
-| 919
+| 959
 |-
 |
 |
@@ -42,10 +42,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 7
 |-
 | Apatite
-| 95
+| 97
 | ap
 | Apatite
-| 213
+| 219
 |-
 | Armalcolite
 | 11
@@ -66,10 +66,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 1
 |-
 | Biotite
-| 200
+| 214
 | bi
 | Biotite
-| 602
+| 616
 |-
 |
 |
@@ -99,7 +99,7 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 30
 | carb
 | Carbonate
-| 26
+| 40
 |-
 |
 |
@@ -144,16 +144,16 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 3
 |-
 | Clinopyroxene
-| 3279
+| 4206
 | cpx
 | Clinopyroxene
-| 4580
+| 5522
 |-
 |
 |
 | pig
 | Pigeonite
-| 185
+| 187
 |-
 |
 |
@@ -183,7 +183,7 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 90
 | cor
 | Corundum
-| 131
+| 132
 |-
 | Cristobalite
 | 30
@@ -228,10 +228,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 87
 |-
 | Fluid
-| 3231
+| 3867
 | fl
 | Fluid
-| 2641
+| 3323
 |-
 |
 |
@@ -264,10 +264,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 0
 |-
 | Garnet
-| 1852
+| 1956
 | gt
 | Garnet
-| 2199
+| 2303
 |-
 |
 |
@@ -330,16 +330,16 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 250
 |-
 | Leucite
-| 169
+| 241
 | leuc
 | Leucite
-| 189
+| 262
 |-
 | Liquid
-| 11408
+| 14587
 | liq
 | Liquid
-| 13560
+| 16750
 |-
 |
 |
@@ -348,10 +348,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 69
 |-
 | Melilite
-| 59
+| 71
 | mel
 | Melilite
-| 38
+| 50
 |-
 |
 |
@@ -432,16 +432,16 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 7
 |-
 | Nepheline
-| 75
+| 87
 | neph
 | Nepheline
-| 88
+| 100
 |-
 | Olivine
-| 2801
+| 4076
 | ol
 | Olivine
-| 4090
+| 5392
 |-
 |
 |
@@ -456,10 +456,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 4
 |-
 | Orthopyroxene
-| 1790
+| 2105
 | opx
 | Orthopyroxene
-| 2845
+| 2987
 |-
 |
 |
@@ -468,16 +468,16 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 5
 |-
 | Oxide
-| 426
+| 443
 | ox
 | Oxide
-| 247
+| 264
 |-
 |
 |
 | ilm
 | Ilmenite
-| 653
+| 696
 |-
 |
 |
@@ -516,10 +516,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 1
 |-
 | Plagioclase
-| 1877
+| 2822
 | plag
 | Plagioclase
-| 3168
+| 4123
 |-
 |
 |
@@ -534,10 +534,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 116
 |-
 | Potassium feldspar
-| 230
+| 232
 | kfs
 | Potassium feldspar
-| 607
+| 611
 |-
 | Potassium metasilicate
 | 5
@@ -552,10 +552,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 45
 |-
 | Quartz
-| 105
+| 108
 | qz
 | Quartz
-| 966
+| 972
 |-
 | Ringwoodite
 | 53
@@ -564,10 +564,16 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 57
 |-
 | Rutile
-| 75
+| 76
 | rut
 | Rutile
-| 217
+| 218
+|-
+| Scapolite
+| 9
+| sc
+| Scapolite
+| 9
 |-
 | Sillimanite
 | 7
@@ -606,10 +612,10 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 11
 |-
 | Spinel
-| 1467
+| 1991
 | spn
 | Spinel
-| 3115
+| 3686
 |-
 |
 |
@@ -621,7 +627,7 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 |
 | mgt
 | Magnetite
-| 28
+| 36
 |-
 |
 |
@@ -678,16 +684,16 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 | 1
 |-
 | Titanite
-| 78
+| 80
 | tit
 | Titanite
-| 108
+| 112
 |-
 | Tridymite
-| 73
+| 74
 | trid
 | Tridymite
-| 122
+| 123
 |-
 | Wadsleyite
 | 15
