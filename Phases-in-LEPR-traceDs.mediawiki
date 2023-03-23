@@ -1,0 +1,737 @@
+Use the full name of the phase group in the "Phase" column for chemical analyses.
+
+The species abbreviations in the "Abbreviation" column can be used a parameters for mineral modes.
+
+If a phase or species name or abbreviation does not appear on the list below, please add a new Issue.
+
+{| class="wikitable"
+! Phase
+! Data records
+! Abbreviation
+! Description
+! Occurrences
+|-
+| Amphibole
+| 517
+| amph
+| Amphibole
+| 919
+|-
+|
+|
+| rich
+| Richterite
+| 8
+|-
+|
+|
+| trm
+| Tremolite
+| 1
+|-
+| Anhydrite
+| 0
+| anhy
+| Anhydrite
+| 12
+|-
+| Anhydrous B
+| 2
+| anhyB
+| Anhydrous B
+| 7
+|-
+| Apatite
+| 95
+| ap
+| Apatite
+| 213
+|-
+| Armalcolite
+| 11
+| armc
+| Armalcolite
+| 9
+|-
+|
+|
+| fpsb
+| Ferropseudobrookite
+| 4
+|-
+|
+|
+| karr
+| Karrooite
+| 1
+|-
+| Biotite
+| 200
+| bi
+| Biotite
+| 602
+|-
+|
+|
+| phl
+| Phlogopite
+| 36
+|-
+| Bridgmanite
+| 39
+| mgpv
+| Bridgmanite
+| 53
+|-
+| CaAl2SiO6
+| 5
+| cas
+| CaAl2SiO6
+| 8
+|-
+| CaAl4Si2O11
+| 3
+| cal4si2
+| CaAl4Si2O11
+| 3
+|-
+| Carbonate
+| 30
+| carb
+| Carbonate
+| 26
+|-
+|
+|
+| mag
+| Magnesite
+| 9
+|-
+| Carnegieite
+| 0
+| carn
+| Carnegieite
+| 108
+|-
+| CaSi perovskite
+| 38
+| capv
+| CaSi perovskite
+| 70
+|-
+| Chevkinite
+| 3
+| chevk
+| Chevkinite
+| 26
+|-
+| Chlorite
+| 0
+| chl
+| Chlorite
+| 1
+|-
+| Clay
+| 1
+| clay
+| Clay
+| 1
+|-
+| Clinohumite
+| 1
+| chm
+| Clinohumite
+| 3
+|-
+| Clinopyroxene
+| 3279
+| cpx
+| Clinopyroxene
+| 4580
+|-
+|
+|
+| pig
+| Pigeonite
+| 185
+|-
+|
+|
+| di
+| Diopside
+| 6
+|-
+| Coesite
+| 5
+| coe
+| Coesite
+| 117
+|-
+| Cohenite
+| 6
+| coh
+| Cohenite
+| 6
+|-
+| Cordierite
+| 20
+| crd
+| Cordierite
+| 18
+|-
+| Corundum
+| 90
+| cor
+| Corundum
+| 131
+|-
+| Cristobalite
+| 30
+| crst
+| Cristobalite
+| 41
+|-
+| Epidote
+| 43
+| ep
+| Epidote
+| 57
+|-
+|
+|
+| all
+| Allanite
+| 19
+|-
+|
+|
+| zo
+| Zoisite
+| 52
+|-
+| Eskolaite
+| 36
+| esk
+| Eskolaite
+| 36
+|-
+| Ferrobustamite
+| 1
+| fb
+| Ferrobustamite
+| 1
+|-
+| Ferropericlase
+| 85
+| mw
+| Ferropericlase
+| 87
+|-
+| Fluid
+| 3231
+| fl
+| Fluid
+| 2641
+|-
+|
+|
+| vap
+| Vapor
+| 17
+|-
+|
+|
+| brine
+| Brine
+| 8
+|-
+|
+|
+| h2o
+| Aqueous Fluid
+| 29
+|-
+|
+|
+| hcl
+| Hydrochloric Acid
+| 2
+|-
+|
+|
+| co2
+| CO2 vapor
+| 0
+|-
+| Garnet
+| 1852
+| gt
+| Garnet
+| 2199
+|-
+|
+|
+| py
+| Pyrope
+| 2
+|-
+|
+|
+| maj
+| Majorite
+| 0
+|-
+| Halide
+| 0
+| salt
+| Halide
+| 5
+|-
+|
+|
+| metf
+| Metal Fluoride
+| 4
+|-
+|
+|
+| metcl
+| Metal Chloride
+| 10
+|-
+| Hollandite
+| 10
+| hol
+| Hollandite
+| 11
+|-
+| Kalsilite
+| 36
+| kal
+| Kalsilite
+| 0
+|-
+|
+|
+| kalh
+| Hexagonal kalsilite
+| 25
+|-
+|
+|
+| kalo
+| Orthorhombic kalsilite
+| 20
+|-
+| Kyanite
+| 78
+| ky
+| Kyanite
+| 250
+|-
+| Leucite
+| 169
+| leuc
+| Leucite
+| 189
+|-
+| Liquid
+| 11408
+| liq
+| Liquid
+| 13560
+|-
+|
+|
+| liqc
+| Carbonatite melt
+| 69
+|-
+| Melilite
+| 59
+| mel
+| Melilite
+| 38
+|-
+|
+|
+| geh
+| Gehlenite
+| 0
+|-
+|
+|
+| aker
+| Akermanite
+| 0
+|-
+| Merwinite
+| 2
+| merw
+| Merwinite
+| 2
+|-
+| Metal
+| 368
+| met
+| Metal
+| 250
+|-
+|
+|
+| au
+| Gold
+| 27
+|-
+|
+|
+| fe
+| Iron
+| 13
+|-
+| Metal liquid
+| 272
+| liqm
+| Metal liquid
+| 393
+|-
+| Monazite
+| 45
+| monz
+| Monazite
+| 54
+|-
+| Montdorite
+| 1
+| montd
+| Montdorite
+| 1
+|-
+| Mullite
+| 46
+| mul
+| Mullite
+| 90
+|-
+| Muscovite
+| 11
+| ms
+| Muscovite
+| 66
+|-
+| Na-aluminate Ca-ferrite type
+| 2
+| cf
+| Na-aluminate Ca-ferrite type
+| 2
+|-
+| Na-K-rich aluminosilicate
+| 3
+| nals
+| Na-K-rich aluminosilicate
+| 7
+|-
+| Nepheline
+| 75
+| neph
+| Nepheline
+| 88
+|-
+| Olivine
+| 2801
+| ol
+| Olivine
+| 4090
+|-
+|
+|
+| fay
+| Fayalite
+| 2
+|-
+|
+|
+| for
+| Forsterite
+| 4
+|-
+| Orthopyroxene
+| 1790
+| opx
+| Orthopyroxene
+| 2845
+|-
+|
+|
+| en
+| Enstatite
+| 5
+|-
+| Oxide
+| 426
+| ox
+| Oxide
+| 247
+|-
+|
+|
+| ilm
+| Ilmenite
+| 653
+|-
+|
+|
+| ak
+| Akimotoite
+| 4
+|-
+|
+|
+| hem
+| Hematite
+| 19
+|-
+| Periclase
+| 0
+| per
+| Periclase
+| 35
+|-
+| Perovskite
+| 73
+| pv
+| Perovskite
+| 81
+|-
+| Phase E
+| 0
+| phsE
+| Phase E
+| 2
+|-
+| Phase F
+| 1
+| phsF
+| Phase F
+| 1
+|-
+| Plagioclase
+| 1877
+| plag
+| Plagioclase
+| 3168
+|-
+|
+|
+| an
+| Anorthite
+| 136
+|-
+| Potassium disilicate
+| 111
+| kdi
+| Potassium disilicate
+| 116
+|-
+| Potassium feldspar
+| 230
+| kfs
+| Potassium feldspar
+| 607
+|-
+| Potassium metasilicate
+| 5
+| kmeta
+| Potassium metasilicate
+| 5
+|-
+| Potassium tetrasilicate
+| 42
+| ktetr
+| Potassium tetrasilicate
+| 45
+|-
+| Quartz
+| 105
+| qz
+| Quartz
+| 966
+|-
+| Ringwoodite
+| 53
+| rgw
+| Ringwoodite
+| 57
+|-
+| Rutile
+| 75
+| rut
+| Rutile
+| 217
+|-
+| Sillimanite
+| 7
+| sil
+| Sillimanite
+| 57
+|-
+| Sodalite
+| 8
+| sod
+| Sodalite
+| 0
+|-
+|
+|
+| ha
+| Hauyne
+| 9
+|-
+| Sodium disilicate
+| 0
+| nadi
+| Sodium disilicate
+| 50
+|-
+| Sodium metasilicate
+| 0
+| namt
+| Sodium metasilicate
+| 40
+|-
+| Sodium orthosilicate
+| 0
+| naor
+| Sodium orthosilicate
+| 11
+|-
+| Spinel
+| 1467
+| spn
+| Spinel
+| 3115
+|-
+|
+|
+| crmt
+| Chromite
+| 1
+|-
+|
+|
+| mgt
+| Magnetite
+| 28
+|-
+|
+|
+| uv
+| Ulvospinel
+| 0
+|-
+|
+|
+| tmg
+| Titanomagnetite
+| 26
+|-
+| Staurolite
+| 6
+| st
+| Staurolite
+| 10
+|-
+| Stishovite
+| 19
+| stis
+| Stishovite
+| 69
+|-
+| Sulfide
+| 57
+| sul
+| Sulfide
+| 59
+|-
+| Sulfide liquid
+| 93
+| liqs
+| Sulfide liquid
+| 104
+|-
+| Superhydrous B
+| 2
+| supB
+| Superhydrous B
+| 2
+|-
+| Talc
+| 1
+| tc
+| Talc
+| 5
+|-
+| Ti-Si composition
+| 1
+| tisi
+| Ti-Si composition
+| 1
+|-
+| Titanite
+| 78
+| tit
+| Titanite
+| 108
+|-
+| Tridymite
+| 73
+| trid
+| Tridymite
+| 122
+|-
+| Wadsleyite
+| 15
+| wads
+| Wadsleyite
+| 22
+|-
+| Whitlockite
+| 62
+| wh
+| Whitlockite
+| 66
+|-
+| Wollastonite
+| 1
+| wo
+| Wollastonite
+| 9
+|-
+| Zircon
+| 88
+| zr
+| Zircon
+| 99
+|}
+
+----
+'''Notes'''
+
+* Chromite and Magnetite are listed with Spinel
+* Ferropericlase is synonymous with Magnesiowustite
+
+* The abbreviation "ak" is used here for Akimotoite; Akermanite is "aker"
+* The abbreviation "fb" is used here for Ferrobustamite; Ferropseudobrookite is "fpsb" or "armc"
+* The abbreviation "flu" is used here for Fluorite; Fluid is "fl"
+
+* Bridgmanite = (Mg,Fe)SiO<sub>3</sub>
+* CaSi perovskite = CaSiO<sub>3</sub>, a.k.a. Davemaoite
+* Perovskite = CaTiO<sub>3</sub>
+* Anhydrous B = (Mg,Fe)<sub>14</sub>Si<sub>5</sub>O<sub>24</sub>
+* Phase B = (Mg,Fe)<sub>12</sub>Si<sub>4</sub>O<sub>19</sub>(OH)<sub>2</sub>
+* Superhydrous B = (Mg,Fe)<sub>10</sub>Si<sub>3</sub>O<sub>14</sub>(OH)<sub>4</sub>
+* Phase F = (Mg,Fe)Si<sub>2</sub>O<sub>4</sub>(OH)<sub>2</sub>
+
+----
+
+''This wiki code has been generated with [http://www.ebruni.it/software/os/i_love_wiki/index.mpl  '''I love wiki'''], an HTML to wiki syntax converter''
