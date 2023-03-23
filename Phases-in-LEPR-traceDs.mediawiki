@@ -1,8 +1,8 @@
 Use the full name of the phase group in the "Phase" column for chemical analyses.
 
-The species abbreviations in the "Abbreviation" column can be used a parameters for mineral modes.
+The species abbreviations in the "Abbreviation" column can be used a parameters for mineral modes present in experimental run products (or the starting material).
 
-If a phase or species name or abbreviation does not appear on the list below, please add a new Issue.
+If a phase or species name / abbreviation does not appear on the list below, please add a new Issue.
 
 {| class="wikitable"
 ! Phase
@@ -729,6 +729,7 @@ If a phase or species name or abbreviation does not appear on the list below, pl
 * The abbreviation "ak" is used here for Akimotoite; Akermanite is "aker"
 * The abbreviation "fb" is used here for Ferrobustamite; Ferropseudobrookite is "fpsb" or "armc"
 * The abbreviation "flu" is used here for Fluorite; Fluid is "fl"
+* The abbreviation "liq" is used here for silicate melts; Melilite is "mel"
 
 * Bridgmanite = (Mg,Fe)SiO<sub>3</sub>
 * CaSi perovskite = CaSiO<sub>3</sub>, a.k.a. Davemaoite
