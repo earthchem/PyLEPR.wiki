@@ -46,6 +46,8 @@
 
 '''Units for censored data'''
 
+Note that a value entered as "bdl" (below detection limit) will automatically be given units of "lt_none" (unknown detection limit). A value entered as "x" will automatically be given units of "gt_none" (present not quantified).
+
 {| class="wikitable"
 ! name !! description
 |-
