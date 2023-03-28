@@ -1,4 +1,4 @@
-Regular units
+**Regular units**
 
 {| class="wikitable"
 ! name !! description
