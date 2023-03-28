@@ -1,4 +1,4 @@
-''Regular units''
+'''Regular units'''
 
 {| class="wikitable"
 ! name !! description
@@ -44,7 +44,7 @@
 | wtfrac || weight fraction
 |}
 
-''Units for censored data''
+'''Units for censored data'''
 
 {| class="wikitable"
 ! name !! description
