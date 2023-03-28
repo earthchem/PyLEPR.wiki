@@ -23,3 +23,5 @@ Examples: NNO-2<->NNO+2, &lt;QFM.
 |-
 | QFM || Quartz-fayalite-magnetite buffer
 |}
+
+''This wiki code has been generated with [https://tableconvert.com/csv-to-mediawiki '''TableConvert'''], a CSV to MediaWiki converter''
