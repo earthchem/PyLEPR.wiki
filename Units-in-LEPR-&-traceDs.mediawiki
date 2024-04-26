@@ -46,7 +46,7 @@
 
 '''Units for censored data'''
 
-Note that a value entered as "bdl" (below detection limit) will automatically be given units of "lt_none" (unknown detection limit). A value entered as "x" will automatically be given units of "gt_none" (present not quantified).
+Note that a value entered as "bdl" (below detection limit) will automatically be given units of "lt_none" (unknown detection limit). A value entered as "x" will automatically be given units of "gt_none" (present not quantified). A value entered as "<Num" where the units for the column are "wt%" will be given the units "lt_wt%", and so on.
 
 {| class="wikitable"
 ! name !! description
