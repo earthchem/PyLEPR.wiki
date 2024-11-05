@@ -4,8 +4,8 @@
 | Belt    | Belt apparatus                    |
 | CSPV    | Cold-seal pressure vessal         |
 | IHPV    | Internally heated pressure vessal |
+| LHDAC   | Laser heated diamond anvil cell   |
 | MA      | Multi-anvil apparatus             |
 | PC      | Piston-cylinder apparatus         |
-| no_info | No information provided           |
 | RQAC    | Rapid quench autoclave            |
-| LHDAC   | Laser heated diamond anvil cell   |
+| no_info | No information provided           |
