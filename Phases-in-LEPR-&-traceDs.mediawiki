@@ -1,6 +1,6 @@
 Use the full name of the phase group in the "Description" column for chemical analyses.
 
-The species abbreviations in the "Abbreviation" column can be used a parameters for mineral modes present in experimental run products (or the starting material). Any of these abbreviations can be followed by "error" or "_err" to indicate uncertainties. Enter a value of "x" to denote a species that is "present not quantified".
+The species abbreviations in the "Abbreviation" column can be used as parameters for mineral modes present in experimental run products (or the starting material). Any of these abbreviations can be followed by "error" or "_err" to indicate uncertainties. Enter a value of "x" to denote a species that is "present not quantified".
 
 If a phase or species name / abbreviation does not appear on the list below, please add a new Issue.
 
