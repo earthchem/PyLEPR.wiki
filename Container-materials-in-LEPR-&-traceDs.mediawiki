@@ -1,0 +1,65 @@
+For multiple materials make a comma delimited list.
+
+{| class="wikitable"
+! name !! description
+|-
+| Ag || Silver capsules
+|-
+| AgPd || Silver-palladium alloy capsules
+|-
+| Al2O3 || Alumina capsules
+|-
+| Au || Gold capsules
+|-
+| AuPd || Gold-palldium alloy capsules
+|-
+| AuPt || Gold-platinum alloy capsules
+|-
+| C || Graphite capsules
+|-
+| Fe || Iron capsules
+|-
+| FeNi || Fe-Ni alloy
+|-
+| FeNiCo || Fe-Ni-Co alloy
+|-
+| FePt || Iron-platinum alloy capsules
+|-
+| Ir || Iridium capsules
+|-
+| MgO || Magnesium oxide (periclase) capsules
+|-
+| Mo || Molybdenum capsules
+|-
+| Nb || Niobium capsules
+|-
+| NiAu || Nickel-gold alloy capsules
+|-
+| NiPt || Nickel-platinum alloy capsules
+|-
+| no_info || No information on capsule material
+|-
+| Oliv || Olivine capsule
+|-
+| Pd || Palladium capsules
+|-
+| Pt || Platinum capsules
+|-
+| PtCu || Platinum-copper alloy capsules
+|-
+| PtRe || Platinum-rhenium alloy capsules
+|-
+| PtRh || Platinum-rhodium alloy capsules
+|-
+| Re || Rhenium capsules
+|-
+| Rh || Rhodium capsule
+|-
+| Silica || Silicon dioxide glass capsule
+|-
+| Spinel || Spinel capsule
+|-
+| W(Fe) || Tungsten capsule with Fe powder
+|}
+
+''This wiki code has been generated with [https://tableconvert.com/csv-to-mediawiki '''TableConvert'''], a CSV to MediaWiki converter''
