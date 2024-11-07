@@ -1,12 +1,12 @@
 The fO2 conditions column may contain modifiers of the form:
-<= just below, &lt; less than, &lt;-&gt; between, ˜ approximately. Each buffer may be suffixed with a +/-&lt;number&gt;, denoting a relative offset in log10 units.
+<= just below, &lt; less than, &lt;-&gt; between, ˜ approximately. Each buffer may be suffixed with a +[number] or -[number], denoting a relative offset in log10 units.
 Examples: NNO-2<->NNO+2, &lt;QFM.
 
 {| class="wikitable"
 ! Abbreviation
 ! Buffer
 |-
-| &lt;number&gt; || log10 oxygen fugacity
+| [number] || log10 oxygen fugacity
 |-
 | CCO || Graphite-carbon monoxide buffer
 |-
