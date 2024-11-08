@@ -703,6 +703,12 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 |-
 |
 |
+| lcpx
+| Low-Ca pyroxene
+| 0
+|-
+|
+|
 | pig
 | Pigeonite
 | 187
