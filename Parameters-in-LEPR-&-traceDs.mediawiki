@@ -39,9 +39,9 @@ On either of the Bulk tabs, abbreviations from the Phases list can be entered as
 |-
 | CO2 || carbon dioxide || 44.0095 || ''' ''' || C || carbon || 12.0107
 |-
-| volatiles || total dissolved volatiles || N/A || ''' ''' || H2OP || crystal water (h2o+) || 18.01528
+| H2OP || crystal water (h2o+) || 18.01528 || ''' ''' || volatiles || total dissolved volatiles || N/A
 |-
-| LOI || loss on ignition || N/A || ''' ''' || H2OM || crystal water (h2o-) || 18.01528
+| H2OM || crystal water (h2o-) || 18.01528 || ''' ''' || LOI || loss on ignition || N/A
 |-
 | total || analytical total || N/A ||  ||  ||  || 
 |}
