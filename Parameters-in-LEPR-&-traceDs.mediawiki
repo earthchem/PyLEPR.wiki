@@ -3,43 +3,51 @@ Any of these names can be followed by "error" or "_err" to indicate uncertaintie
 On either of the Bulk tabs, abbreviations from the Phases list can be entered as parameters to denote mineral modes.
 
 {| class="wikitable"
+! name !! description !! mw !! ''' ''' !! name !! description !! mv
+|-
+| SiO2 || silica oxide || 60.0843 || ''' ''' || Si || silica || 28.0855
+|-
+| TiO2 || titanium oxide || 79.8658 || ''' ''' || Ti || titanium || 47.867
+|-
+| Al2O3 || aluminium oxide || 101.9613 || ''' ''' || Al || aluminum || 26.9815386
+|-
+| Fe2O3 || ferric iron oxide (tri-valent iron) || 159.6882 || ''' ''' || Fe || iron || 55.845
+|-
+| Cr2O3 || chromium oxide || 151.9904 || ''' ''' || Cr || chromium || 51.9961
+|-
+| FeO || ferrous iron oxide (di-valent) || 71.8444 || ''' ''' || Fe2/Fetot || ferrous/total iron ratio || N/A
+|-
+| MnO || manganese oxide || 70.93745 || ''' ''' || Mn || manganese || 54.938045
+|-
+| MgO || magnesium oxide || 40.3044 || ''' ''' || Mg || magnesium || 24.305
+|-
+| NiO || nickel oxide || 74.6928 || ''' ''' || Ni || nickel || 58.6934
+|-
+| CoO || cobalt oxide || 74.9326 || ''' ''' || Co || cobalt || 58.933195
+|-
+| CaO || calcium oxide || 56.0774 || ''' ''' || Ca || calcium || 40.078
+|-
+| Na2O || sodium oxide || 61.97894 || ''' ''' || Na || sodium || 22.989769
+|-
+| K2O || potassium oxide || 94.196 || ''' ''' || K || potassium || 39.0983
+|-
+| P2O5 || phosphorous oxide || 141.9445 || ''' ''' || P || phosphorous || 30.97376
+|-
+| H2O || water || 18.01528 || ''' ''' || OH || hydroxide || 17.008
+|-
+| H2 || hydrogen || 2.01588 || ''' ''' || O || oxygen || 15.9994
+|-
+| CO2 || carbon dioxide || 44.0095 || ''' ''' || C || carbon || 12.0107
+|-
+| volatiles || total dissolved volatiles || N/A || ''' ''' || H2OP || crystal water (h2o+) || 18.01528
+|-
+| LOI || loss on ignition || N/A || ''' ''' || H2OM || crystal water (h2o-) || 18.01528
+|-
+| total || analytical total || N/A ||  ||  ||  || 
+|}
+
+{| class="wikitable"
 ! name !! description !! mv !! ''' ''' !! name !! description !! mw
-|-
-| Si || silica || 28.0855 || ''' ''' || SiO2 || silica oxide || 60.0843
-|-
-| Ti || titanium || 47.867 || ''' ''' || TiO2 || titanium oxide || 79.8658
-|-
-| Al || aluminum || 26.9815386 || ''' ''' || Al2O3 || aluminium oxide || 101.9613
-|-
-| Fe || iron || 55.845 || ''' ''' || Fe2O3 || ferric iron oxide (tri-valent iron) || 159.6882
-|-
-| Cr || chromium || 51.9961 || ''' ''' || Cr2O3 || chromium oxide || 151.9904
-|-
-| Fe2/Fetot || ferrous/total iron ratio || N/A || ''' ''' || FeO || ferrous iron oxide (di-valent) || 71.8444
-|-
-| Mn || manganese || 54.938045 || ''' ''' || MnO || manganese oxide || 70.93745
-|-
-| Mg || magnesium || 24.305 || ''' ''' || MgO || magnesium oxide || 40.3044
-|-
-| Ni || nickel || 58.6934 || ''' ''' || NiO || nickel oxide || 74.6928
-|-
-| Co || cobalt || 58.933195 || ''' ''' || CoO || cobalt oxide || 74.9326
-|-
-| Ca || calcium || 40.078 || ''' ''' || CaO || calcium oxide || 56.0774
-|-
-| Na || sodium || 22.989769 || ''' ''' || Na2O || sodium oxide || 61.97894
-|-
-| K || potassium || 39.0983 || ''' ''' || K2O || potassium oxide || 94.196
-|-
-| P || phosphorous || 30.97376 || ''' ''' || P2O5 || phosphorous oxide || 141.9445
-|-
-| OH || hydroxide || 17.008 || ''' ''' || H2O || water || 18.01528
-|-
-| H || hydrogen || 1.00794 || ''' ''' || H2OP || crystal water (h2o+) || 18.01528
-|-
-| H2 || hydrogen || 2.01588 || ''' ''' || H2OM || crystal water (h2o-) || 18.01528
-|-
-| C || carbon || 12.0107 || ''' ''' || CO2 || carbon dioxide || 44.0095
 |-
 | S || sulfur || 32.065 || ''' ''' || SO3 || sulfur trioxide || 80.0632
 |-
@@ -52,13 +60,6 @@ On either of the Bulk tabs, abbreviations from the Phases list can be entered as
 | - || - || - || ''' ''' || KCl || potassium chloride || 74.5513
 |-
 | F || fluorine || 18.9984 || ''' ''' || F2O || fluorine oxide || 53.99621
-|-
-| volatiles || total dissolved volatiles || N/A || ''' ''' || LOI || loss on ignition || N/A
-|-
-| O || oxygen || 15.9994 || ''' ''' || total || analytical total || N/A
-|}
-{| class="wikitable"
-! name !! description !! mv !! ''' ''' !! name !! description !! mw
 |-
 | Li || lithium || 6.941 || ''' ''' || Li2O || lithium oxide || 29.8814
 |-
