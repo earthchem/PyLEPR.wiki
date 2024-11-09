@@ -1,0 +1,221 @@
+Any of these names can be followed by "error" or "_err" to indicate uncertainties.
+
+On either of the Bulk tabs, abbreviations from the Phases list can be entered as parameters to denote mineral modes.
+
+{| class="wikitable"
+! name !! description !! mv !! ''' ''' !! name !! description !! mw
+|-
+| Si || silica || 28.0855 || ''' ''' || SiO2 || silica oxide || 60.0843
+|-
+| Ti || titanium || 47.867 || ''' ''' || TiO2 || titanium oxide || 79.8658
+|-
+| Al || aluminum || 26.9815386 || ''' ''' || Al2O3 || aluminium oxide || 101.9613
+|-
+| Fe || iron || 55.845 || ''' ''' || Fe2O3 || ferric iron oxide (tri-valent iron) || 159.6882
+|-
+| Cr || chromium || 51.9961 || ''' ''' || Cr2O3 || chromium oxide || 151.9904
+|-
+| Fe2/Fetot || ferrous/total iron ratio || N/A || ''' ''' || FeO || ferrous iron oxide (di-valent) || 71.8444
+|-
+| Mn || manganese || 54.938045 || ''' ''' || MnO || manganese oxide || 70.93745
+|-
+| Mg || magnesium || 24.305 || ''' ''' || MgO || magnesium oxide || 40.3044
+|-
+| Ni || nickel || 58.6934 || ''' ''' || NiO || nickel oxide || 74.6928
+|-
+| Co || cobalt || 58.933195 || ''' ''' || CoO || cobalt oxide || 74.9326
+|-
+| Ca || calcium || 40.078 || ''' ''' || CaO || calcium oxide || 56.0774
+|-
+| Na || sodium || 22.989769 || ''' ''' || Na2O || sodium oxide || 61.97894
+|-
+| K || potassium || 39.0983 || ''' ''' || K2O || potassium oxide || 94.196
+|-
+| P || phosphorous || 30.97376 || ''' ''' || P2O5 || phosphorous oxide || 141.9445
+|-
+| OH || hydroxide || 17.008 || ''' ''' || H2O || water || 18.01528
+|-
+| H || hydrogen || 1.00794 || ''' ''' || H2OP || crystal water (h2o+) || 18.01528
+|-
+| H2 || hydrogen || 2.01588 || ''' ''' || H2OM || crystal water (h2o-) || 18.01528
+|-
+| C || carbon || 12.0107 || ''' ''' || CO2 || carbon dioxide || 44.0095
+|-
+| S || sulfur || 32.065 || ''' ''' || SO3 || sulfur trioxide || 80.0632
+|-
+| - || - || - || ''' ''' || SO2 || sulfur dioxide || 64.066
+|-
+| Cl || chlorine || 35.453 || ''' ''' || HCl || hydrogen chloride || 36.46
+|-
+| - || - || - || ''' ''' || NaCl || sodium chloride || 58.44
+|-
+| - || - || - || ''' ''' || KCl || potassium chloride || 74.5513
+|-
+| F || fluorine || 18.9984 || ''' ''' || F2O || fluorine oxide || 53.99621
+|-
+| volatiles || total dissolved volatiles || N/A || ''' ''' || LOI || loss on ignition || N/A
+|-
+| O || oxygen || 15.9994 || ''' ''' || total || analytical total || N/A
+|}
+{| class="wikitable"
+! name !! description !! mv !! ''' ''' !! name !! description !! mw
+|-
+| Li || lithium || 6.941 || ''' ''' || Li2O || lithium oxide || 29.8814
+|-
+| Be || beryllium || 9.012182 || ''' ''' || BeO || beryllium oxide || 25.01
+|-
+| B || boron || 10.811 || ''' ''' || B2O3 || boron oxide || 69.6182
+|-
+| Sc || scandium || 44.955912 || ''' ''' || Sc2O3 || scandium oxide || 137.91
+|-
+| V || vanadium || 50.9415 || ''' ''' || V2O5 || vanadium pentoxide || 181.88
+|-
+| - || - || - || ''' ''' || V2O3 || vanadium sesquioxide || 149.8812
+|-
+| Cu || copper || 63.546 || ''' ''' || CuO || copper oxide || 79.545
+|-
+| Zn || zinc || 65.38 || ''' ''' || ZnO || zinc oxide || 81.39
+|-
+| Ga || gallium || 69.723 ||  ||  ||  || 
+|-
+| Ge || germanium || 72.63 ||  ||  ||  || 
+|-
+| As || arsenic || 74.9216 ||  ||  ||  || 
+|-
+| Se || selenium || 78.96 ||  ||  ||  || 
+|-
+| Br || bromium || 79.904 ||  ||  ||  || 
+|-
+| Rb || rubidium || 85.4678 || ''' ''' || Rb2O || rubidium oxide || 186.935
+|-
+| Sr || strontium || 87.62 || ''' ''' || SrO || stronium oxide || 103.6194
+|-
+| Y || yttrium || 88.90585 || ''' ''' || Y2O3 || yttrium oxide || 225.81
+|-
+| Zr || zirconium || 91.224 || ''' ''' || ZrO2 || zirconium oxide || 123.2228
+|-
+| Nb || niobium || 92.90638 || ''' ''' || Nb2O3 || niobium oxide || 233.81
+|-
+| Mo || molybdenum || 95.96 || ''' ''' || Nb2O5 || niobium pentoxide || 265.81
+|-
+| Ru || ruthenium || 101.07 || ''' ''' || RuO2 || ruthenium oxide || 133.07
+|-
+| Rh || rhodium || 102.9055 ||  ||  ||  || 
+|-
+| Pd || palladium || 106.42 ||  ||  ||  || 
+|-
+| Ag || silver || 107.8682 ||  ||  ||  || 
+|-
+| Cd || cadmium || 112.411 ||  ||  ||  || 
+|-
+| Sn || tin || 118.71 ||  ||  ||  || 
+|-
+| In || indium || 114.818 ||  ||  ||  || 
+|-
+| Sb || antimony || 121.76 ||  ||  ||  || 
+|-
+| Te || tellurium || 127.6 ||  ||  ||  || 
+|-
+| I || iodine || 126.90447 ||  ||  ||  || 
+|-
+| Cs || cesium || 132.9054519 || ''' ''' || Cs2O || cesium oxide || 281.81
+|-
+| Ba || barium || 137.327 || ''' ''' || BaO || barium oxide || 153.3264
+|-
+| La || lanthanum || 138.90547 || ''' ''' || La2O3 || lanthanum oxide || 325.81
+|-
+| Ce || cerium || 140.116 || ''' ''' || Ce2O3 || cerium oxide || 328.24
+|-
+| Pr || praseodymium || 140.90765 || ''' ''' || Pr2O3 || praseodymium oxide || 329.813
+|-
+| Nd || neodymium || 144.242 || ''' ''' || Nd2O3 || neodynium oxide || 336.48
+|-
+| Sm || samarium || 150.36 || ''' ''' || Sm2O3 || samarium oxide || 348.72
+|-
+| Eu || europium || 151.964 || ''' ''' || Eu2O3 || europium oxide || 351.926
+|-
+| Gd || gadolinium || 157.25 || ''' ''' || Gd2O3 || gadolinium oxide || 362.5
+|-
+| Tb || terbium || 158.92535 || ''' ''' || Tb2O3 || terbium oxide || 365.85
+|-
+| Dy || dysprosium || 162.5 || ''' ''' || Dy2O3 || dysprosium oxide || 372.998
+|-
+| Ho || holmium || 164.93032 || ''' ''' || Ho2O3 || holmium oxide || 377.86
+|-
+| Er || erbium || 167.259 || ''' ''' || Er2O3 || erbium oxide || 382.56
+|-
+| Tm || thulium || 168.93421 ||  ||  ||  || 
+|-
+| Yb || ytterbium || 173.054 || ''' ''' || Yb2O3 || ytterbium oxide || 394.08
+|-
+| Lu || lutetium || 174.9668 || ''' ''' || Lu2O3 || lutetium oxide || 397.93
+|-
+| ''' ''' || ''' ''' || ''' ''' || ''' ''' || REE_oxide || rare earth element oxides || N/A
+|-
+| Hf || hafnium || 178.49 || ''' ''' || HfO2 || hafnium oxide || 210.4888
+|-
+| Ta || tantalum || 180.94788 || ''' ''' || Ta2O5 || tantalum oxide || 441.893
+|-
+| W || tungsten || 183.84 || ''' ''' || WO3 || tungsten trioxide || 231.84
+|-
+| Re || rhenium || 186.207 || ''' ''' || ReO3 || rhenium trioxide || 234.21
+|-
+| - || - || - || ''' ''' || ReO || rhenium oxide || 202.2064
+|-
+| - || - || - || ''' ''' || ReO2 || rhenium dioxide || 218.206
+|-
+| Os || osmium || 190.23 ||  ||  ||  || 
+|-
+| Ir || iridium || 192.217 ||  ||  ||  || 
+|-
+| Pt || platinum || 195.084 ||  ||  ||  || 
+|-
+| Au || gold || 196.966569 ||  ||  ||  || 
+|-
+| Hg || mercury || 200.59 ||  ||  ||  || 
+|-
+| Tl || thallium || 204.3833 ||  ||  ||  || 
+|-
+| Pb || lead || 207.2 || ''' ''' || PbO || lead oxide || 223.2
+|-
+| Bi || bismuth || 208.9804 ||  ||  ||  || 
+|-
+| Ra || radium || 226 || ''' ''' || RaO || radium oxide || 241.9994
+|-
+| Th || thorium || 232.03806 || ''' ''' || ThO2 || thorium dioxide || 264.04
+|-
+| U || uranium || 238.02891 || ''' ''' || UO2 || uranium oxide || 270.03
+|-
+| He || helium || 4.0026 ||  ||  ||  || 
+|-
+| Ne || neon || 20.1797 ||  ||  ||  || 
+|-
+| Ar || argon || 39.95 ||  ||  ||  || 
+|-
+| Kr || krypton || 83.782 ||  ||  ||  || 
+|-
+| Xe || xenon || 131.293 ||  ||  ||  || 
+|}
+{| class="wikitable"
+! name !! description !! mv !! ''' ''' !! name !! description !! mw
+|-
+| D || deuterium || 2.014102 || ''' ''' || D2O || deuterium oxide || 20.0276
+|-
+| 12C || carbon 12 || 12 ||  ||  ||  || 
+|-
+| 13C || carbon 13 || 13 || ''' ''' || 13CO2 || carbon dioxide 13 || 55
+|-
+| FeS || ferrous sulfide (di-valent) || 87.91 ||  ||  ||  || 
+|-
+| Fe83Si17 || iron83 silicon17 || 5112.59 ||  ||  ||  || 
+|-
+| FeSi || iron silicon || 83.93 ||  ||  ||  || 
+|-
+| Mg(OH)2 || magnesium hydroxide (brucite) || 58.32 ||  ||  ||  || 
+|-
+| MgF2 || magnesium fluoride || 62.3018 ||  ||  ||  || 
+|-
+| CaF2 || calcium fluoride || 78.07 ||  ||  ||  || 
+|}
+
+''This wiki code has been generated with [https://tableconvert.com/csv-to-mediawiki '''TableConvert'''], a CSV to MediaWiki converter''
