@@ -11,7 +11,7 @@
 |-
 | Chloridometer || Analytical instrument that measures chlorine concentration
 |-
-| CHN || "Combustion analysis for carbon, hydrogen and nitrogen"
+| CHN || Combustion analysis for carbon, hydrogen and nitrogen
 |-
 | Clathrate || Clathrate Melting Point Analysis
 |-
