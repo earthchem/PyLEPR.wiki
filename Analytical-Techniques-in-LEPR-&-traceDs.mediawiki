@@ -47,7 +47,7 @@
 |-
 | LA ICP-MS || Laser Inducticely-coupled plasma mass spectroscopy
 |-
-| LECO || "Total carbon determined by a ""LECO carbon analyser"""
+| LECO || Total carbon determined by a LECO carbon analyser
 |-
 | LOI || Loss on ignition
 |-
