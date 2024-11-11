@@ -15,7 +15,7 @@
 |-
 | Clathrate || Clathrate Melting Point Analysis
 |-
-| CO2 || "Carbon dioxide determined by ""Coulometric titration"""
+| CO2 || Carbon dioxide determined by Coulometric titration
 |-
 | CSA || Carbon sulfur analysis
 |-
