@@ -69,6 +69,8 @@
 |-
 | point_count || Point count (for modes)
 |-
+| Raman || Raman spectroscopy of experimentally produced fluid inclusions
+|-
 | SEM || Scanning electron microscopy
 |-
 | SIMS || Secondary ionization mass spectroscopy (ion microprobe)
