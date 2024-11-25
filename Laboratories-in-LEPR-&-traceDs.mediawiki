@@ -31,7 +31,7 @@
 |-
 | ESRF || European Synchrotron Radiation Facility, Grenoble || https://ror.org/02550n020
 |-
-| ETH Zurich || Institute of Geochemistry and Petrology, ETH Zurich || https://ror.org/05a28rw58
+| ETH Zurich || Institut für Geochemie und Petrologie,<br />Eidgenössische Technische Hochschule Zürich || https://ror.org/05a28rw58
 |-
 | Gakushuin University || Department of Chemistry,<br />Gakushuin University || https://ror.org/037s2db26
 |-
@@ -183,111 +183,111 @@
 |-
 | University of British Columbia || Department of Earth, Ocean and Atmospheric Sciences,<br />University of British Columbia || https://ror.org/03rmrcq20
 |-
-| University of Calgary || Department of Earth, Energy, and Environment, University of Calgary || https://ror.org/03yjb2x39
+| University of Calgary || Department of Earth, Energy, and Environment,<br />University of Calgary || https://ror.org/03yjb2x39
 |-
-| University of Cambridge || Department of Earth Sciences, University of Cambridge || https://ror.org/013meh722
+| University of Cambridge || Department of Earth Sciences,<br />University of Cambridge || https://ror.org/013meh722
 |-
 | University of Chicago || Department of the Geophysical Sciences, University of Chicago || https://ror.org/024mw5h28
 |-
-| University of Cincinnati || Department of Geosciences, University of Cincinnati || https://ror.org/01e3m7079
+| University of Cincinnati || Department of Geosciences,<br />University of Cincinnati || https://ror.org/01e3m7079
 |-
-| University of Cologne || Institut für Mineralogie und Geochemie, Universität zu Köln || https://ror.org/00rcxh774
+| University of Cologne || Institut für Mineralogie und Geochemie,<br />Universität zu Köln || https://ror.org/00rcxh774
 |-
-| University of Edinburgh || School of GeoSciences, University of Edinburgh || https://ror.org/01nrxwf90
+| University of Edinburgh || School of GeoSciences,<br />University of Edinburgh || https://ror.org/01nrxwf90
 |-
-| University of Georgia || Department of Goelogy, University of Georgia || https://ror.org/00te3t702
+| University of Georgia || Department of Goelogy,<br />University of Georgia || https://ror.org/00te3t702
 |-
-| University of Greifswald || Institut für Geographie und Geologie, Universität Greifswald || https://ror.org/00r1edq15
+| University of Greifswald || Institut für Geographie und Geologie,<br />Universität Greifswald || https://ror.org/00r1edq15
 |-
-| University of Hawaii || Hawai'i Institute of Geophysics and Planetology, University of Hawaiʻi at Mānoa  || https://ror.org/01wspgy28
+| University of Hawaii || Hawai'i Institute of Geophysics and Planetology,<br />University of Hawaiʻi at Mānoa  || https://ror.org/01wspgy28
 |-
-| University of Houston || Department of Earth and Atmospheric Sciences, University of Houston || https://ror.org/048sx0r50
+| University of Houston || Department of Earth and Atmospheric Sciences,<br />University of Houston || https://ror.org/048sx0r50
 |-
-| University of Iceland || Nordic Volcanological Institute, University of Iceland || https://ror.org/01db6h964
+| University of Iceland || Nordic Volcanological Institute,<br />University of Iceland || https://ror.org/01db6h964
 |-
-| University of Innsbruck || Institute of Mineralogy and Petrography, University of Innsbruck || https://ror.org/054pv6659
+| University of Innsbruck || Institute of Mineralogy and Petrography,<br />University of Innsbruck || https://ror.org/054pv6659
 |-
-| University of Lausanne || Institute of Earth Sciences, University of Lausanne || https://ror.org/019whta54
+| University of Lausanne || Institute of Earth Sciences,<br />University of Lausanne || https://ror.org/019whta54
 |-
-| University of Liege || Institute of Geology, University of Liège || https://ror.org/00afp2z80
+| University of Liege || Institute of Geology,<br />University of Liège || https://ror.org/00afp2z80
 |-
-| University of Lorraine || Centre de Recherches Pétrographiques et Géochimiques, Université de Lorraine || https://ror.org/04vfs2w97
+| University of Lorraine || Centre de Recherches Pétrographiques et Géochimiques,<br />Université de Lorraine || https://ror.org/04vfs2w97
 |-
-| University of Manchester || Department of Earth Sciences, University of Manchester || https://ror.org/027m9bs27
+| University of Manchester || Department of Earth Sciences,<br />University of Manchester || https://ror.org/027m9bs27
 |-
-| University of Maryland || Department of Geology, University of Maryland College Park || https://ror.org/047s2c258
+| University of Maryland || Department of Geology,<br />University of Maryland College Park || https://ror.org/047s2c258
 |-
-| University of Michigan || Department of Geological Sciences, University of Michigan, Ann Arbor || https://ror.org/00jmfr291
+| University of Michigan || Department of Geological Sciences,<br />University of Michigan, Ann Arbor || https://ror.org/00jmfr291
 |-
-| University of Minnesota || Department of Earth and Environmental Sciences, University of Minnesota, Twin Cities || https://ror.org/017zqws13
+| University of Minnesota || Department of Earth and Environmental Sciences,vUniversity of Minnesota, Twin Cities || https://ror.org/017zqws13
 |-
-| University of Montreal || Département de géographie, Université de Montréal || https://ror.org/0161xgx34
+| University of Montreal || Département de géographie,<br />Université de Montréal || https://ror.org/0161xgx34
 |-
-| University of Muenster || Institut für Mineralogie, Westfälische Wilhelms-Universität Münster || https://ror.org/00pd74e08
+| University of Muenster || Institut für Mineralogie,<br />Westfälische Wilhelms-Universität Münster || https://ror.org/00pd74e08
 |-
-| University of Nantes || Laboratoire de Planétologie et Géodynamique de Nantes, Université de Nantes || https://ror.org/03gnr7b55
+| University of Nantes || Laboratoire de Planétologie et Géodynamique de Nantes,<br />Université de Nantes || https://ror.org/03gnr7b55
 |-
-| University of New Brunswick || Department of Earth Sciences, University of New Brunswick || https://ror.org/05nkf0n29
+| University of New Brunswick || Department of Earth Sciences,<br />University of New Brunswick || https://ror.org/05nkf0n29
 |-
-| University of New Mexico || Institute of Meteoritics, University of New Mexico || https://ror.org/05fs6jp91
+| University of New Mexico || Institute of Meteoritics,<br />University of New Mexico || https://ror.org/05fs6jp91
 |-
-| University of North Dakota || School of Geology & Geological Engineering, University of North Dakota || https://ror.org/04a5szx83
+| University of North Dakota || School of Geology & Geological Engineering,<br />University of North Dakota || https://ror.org/04a5szx83
 |-
-| University of Oklahoma || School of Geosciences, University of Oklahoma || https://ror.org/02aqsxs83
+| University of Oklahoma || School of Geosciences,<br />University of Oklahoma || https://ror.org/02aqsxs83
 |-
-| University of Oregon || Department of Earth Sciences, University of Oregon || https://ror.org/0293rh119
+| University of Oregon || Department of Earth Sciences,<br />University of Oregon || https://ror.org/0293rh119
 |-
-| University of Oxford || Department of Earth Sciences, University of Oxford || https://ror.org/052gg0110
+| University of Oxford || Department of Earth Sciences,<br />University of Oxford || https://ror.org/052gg0110
 |-
-| University of Pavia || Department of Earth and Environmental Sciences, University of Pavia || https://ror.org/00s6t1f81
+| University of Pavia || Department of Earth and Environmental Sciences,<br />University of Pavia || https://ror.org/00s6t1f81
 |-
-| University of Perugia || Department of Physics and Geology, University of Perugia || https://ror.org/00x27da85
+| University of Perugia || Department of Physics and Geology,<br />University of Perugia || https://ror.org/00x27da85
 |-
-| University of Potsdam || Institut für Geowissenschaften, Universität Potsdam || https://ror.org/03bnmw459
+| University of Potsdam || Institut für Geowissenschaften,<br />Universität Potsdam || https://ror.org/03bnmw459
 |-
-| University of Rhode Island || Graduate School of Oceanography, University of Rhode Island || https://ror.org/013ckk937
+| University of Rhode Island || Graduate School of Oceanography,<br />University of Rhode Island || https://ror.org/013ckk937
 |-
-| University of Tasmania || Centre for Ore Deposit and Earth Sciences, University of Tasmania || https://ror.org/01ff1ff64
+| University of Tasmania || Centre for Ore Deposit and Earth Sciences,<br />University of Tasmania || https://ror.org/01ff1ff64
 |-
-| University of Texas at Dallas || Department of Geosciences, University of Texas at Dallas || https://ror.org/049emcs32
+| University of Texas at Dallas || Department of Geosciences,<br />University of Texas at Dallas || https://ror.org/049emcs32
 |-
-| University of Tokyo || Earthquake Research Institute, University of Tokyo || https://ror.org/057zh3y96
+| University of Tokyo || Earthquake Research Institute,<br />University of Tokyo || https://ror.org/057zh3y96
 |-
-| University of Toronto || Department of Earth Sciences, University of Toronto || https://ror.org/03dbr7087
+| University of Toronto || Department of Earth Sciences,<br />University of Toronto || https://ror.org/03dbr7087
 |-
-| University of Tsukuba || Institute of Geoscience, University of Tsukuba || https://ror.org/02956yf07
+| University of Tsukuba || Institute of Geoscience,<br />University of Tsukuba || https://ror.org/02956yf07
 |-
-| University of Victoria || School of Earth and Ocean Sciences, University of Victoria || https://ror.org/04s5mat29
+| University of Victoria || School of Earth and Ocean Sciences,<br />University of Victoria || https://ror.org/04s5mat29
 |-
-| University of Vienna || Department für Lithosphärenforschung, Universität Wien || https://ror.org/03prydq77
+| University of Vienna || Department für Lithosphärenforschung,<br />Universität Wien || https://ror.org/03prydq77
 |-
-| University of Washington || Department of Earth and Space Sciences, University of Washington || https://ror.org/00cvxb145
+| University of Washington || Department of Earth and Space Sciences,<br />University of Washington || https://ror.org/00cvxb145
 |-
-| UNLV || Department of Geoscience, University of Nevada, Las Vegas || https://ror.org/0406gha72
+| UNLV || Department of Geoscience,<br />University of Nevada, Las Vegas || https://ror.org/0406gha72
 |-
-| USGS Menlo Park || Magma Dynamics Laboratory, California Volcano Observatory, United States Geolocial Survey || https://ror.org/035a68863
+| USGS Menlo Park || Magma Dynamics Laboratory, California Volcano Observatory,<br />United States Geological Survey, Menlo Park || https://ror.org/035a68863
 |-
-| USGS Reston || Geology, Energy and Minerals Science Center, United States Geological Survey || https://ror.org/01x8cht46
+| USGS Reston || Geology, Energy and Minerals Science Center,<br />United States Geological Survey, Reston || https://ror.org/01x8cht46
 |-
-| UT Dallas || Center for Lithospheric Studies, University of Texas at Dallas || https://ror.org/049emcs32
+| UT Dallas || Center for Lithospheric Studies,<br />University of Texas at Dallas || https://ror.org/049emcs32
 |-
-| UTK || Earth, Environmental, and Planetary Sciences, University of Tennessee at Knoxville || https://ror.org/020f3ap87
+| UTK || Earth, Environmental, and Planetary Sciences,<br />University of Tennessee at Knoxville || https://ror.org/020f3ap87
 |-
-| Utrecht University || Department of Earth Sciences, Utrecht University || https://ror.org/04pp8hn57
+| Utrecht University || Department of Earth Sciences,<br />Utrecht University || https://ror.org/04pp8hn57
 |-
-| Vanderbilt University || Department of Earth and Environmental Sciences, Vanderbilt University || https://ror.org/02vm5rt34
+| Vanderbilt University || Department of Earth and Environmental Sciences,<br />Vanderbilt University || https://ror.org/02vm5rt34
 |-
-| Virginia Tech || Department of Geosciences, Virginia Tech || https://ror.org/02smfhw86
+| Virginia Tech || Department of Geosciences,<br />Virginia Tech || https://ror.org/02smfhw86
 |-
-| VU Amsterdam || Faculty of Earth and Life Sciences, Vrije Universiteit Amsterdam || https://ror.org/008xxew50
+| VU Amsterdam || Faculty of Earth and Life Sciences,<br />Vrije Universiteit Amsterdam || https://ror.org/008xxew50
 |-
-| Washington University || Department of Earth, Environmental, and Planetary Sciences, Washington University in St. Louis || https://ror.org/01yc7t268
+| Washington University || Department of Earth, Environmental, and Planetary Sciences,<br /> Washington University in St. Louis || https://ror.org/01yc7t268
 |-
-| Western University || Department of Earth Sciences, University of Western Ontario || https://ror.org/02grkyz14
+| Western University || Department of Earth Sciences,<br />University of Western Ontario || https://ror.org/02grkyz14
 |-
-| WHOI || Department of Geology and Geophysics, Woods Hole Oceanographic Institution || https://ror.org/03zbnzt98
+| WHOI || Department of Geology and Geophysics,<br />Woods Hole Oceanographic Institution || https://ror.org/03zbnzt98
 |-
-| Yale University || Department of Earth & Planetary Sciences, Yale University || https://ror.org/03v76x132
+| Yale University || Department of Earth & Planetary Sciences,<br />Yale University || https://ror.org/03v76x132
 |}
 
 ''This wiki code has been generated with [https://tableconvert.com/csv-to-mediawiki '''TableConvert'''], a CSV to MediaWiki converter''
