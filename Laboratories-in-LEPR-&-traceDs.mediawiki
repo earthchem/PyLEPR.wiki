@@ -187,7 +187,7 @@
 |-
 | University of Cambridge || Department of Earth Sciences,<br />University of Cambridge || https://ror.org/013meh722
 |-
-| University of Chicago || Department of the Geophysical Sciences, University of Chicago || https://ror.org/024mw5h28
+| University of Chicago || Department of the Geophysical Sciences,<br />University of Chicago || https://ror.org/024mw5h28
 |-
 | University of Cincinnati || Department of Geosciences,<br />University of Cincinnati || https://ror.org/01e3m7079
 |-
@@ -219,7 +219,7 @@
 |-
 | University of Michigan || Department of Geological Sciences,<br />University of Michigan, Ann Arbor || https://ror.org/00jmfr291
 |-
-| University of Minnesota || Department of Earth and Environmental Sciences,vUniversity of Minnesota, Twin Cities || https://ror.org/017zqws13
+| University of Minnesota || Department of Earth and Environmental Sciences,<br />University of Minnesota, Twin Cities || https://ror.org/017zqws13
 |-
 | University of Montreal || Département de géographie,<br />Université de Montréal || https://ror.org/0161xgx34
 |-
