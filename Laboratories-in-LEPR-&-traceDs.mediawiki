@@ -9,7 +9,7 @@
 |-
 | Australian National University || Research School of Earth Science,<br />Australian National University || https://ror.org/019wvm592
 |-
-| BNL || National Synchrotron Light Source,<br />Brookhaven National Laboratory || https://ror.org/02ex6cf31
+| BNL || National Synchrotron Light Source,<br />Brookhaven National Laboratory || https://ror.org/02ex6cf31<br />*<I>parent BNL in Upton</I>
 |-
 | Boston University || Department of Earth & Environment,<br />Boston University || https://ror.org/05qwgg493
 |-
@@ -23,7 +23,7 @@
 |-
 | CRPG || Centre de Recherches Petrographiques et Geochimiques,<br />Université de Lorraine || https://ror.org/011nqat45
 |-
-| CSIRO || CSIRO Division of Exploration Geoscience, North Ryde || https://ror.org/03qn8fb07
+| CSIRO || CSIRO Division of Exploration Geoscience, North Ryde || https://ror.org/03qn8fb07<br />*<I>parent CSIRO in Canberra</I>
 |-
 | DESY || Hamburger Synchrotronstrahlungslabor,<br />Deutsches Elektronen-Synchrotron || https://ror.org/01js2sh04
 |-
@@ -129,7 +129,7 @@
 |-
 | Sapienza University of Rome || Dipartimento di Scienze della Terra,<br />Sapienza – Università di Roma || https://ror.org/02be6w209
 |-
-| Shandong CMGB || Shandong Analysis Center,<br />China Metallurgical Geology Bureau || https://ror.org/01n5xv175
+| Shandong CMGB || Shandong Analysis Center,<br />China Metallurgical Geology Bureau || https://ror.org/01n5xv175<br />*<i>parent CMGB in Beijing</I>
 |-
 | Sorbonne University || Institut de Minéralogie, de Physique des Matériaux, et de Cosmochimie,<br />Sorbonne Université || https://ror.org/02en5vm52
 |-
@@ -265,7 +265,7 @@
 |-
 | UNLV || Department of Geoscience,<br />University of Nevada, Las Vegas || https://ror.org/0406gha72
 |-
-| USGS Menlo Park || Magma Dynamics Laboratory, California Volcano Observatory,<br />United States Geological Survey, Menlo Park || https://ror.org/035a68863
+| USGS Menlo Park || Magma Dynamics Laboratory, California Volcano Observatory,<br />United States Geological Survey, Menlo Park || https://ror.org/035a68863<br />*<I>parent UGSG in Reston</I>
 |-
 | USGS Reston || Geology, Energy and Minerals Science Center,<br />United States Geological Survey, Reston || https://ror.org/01x8cht46
 |-
