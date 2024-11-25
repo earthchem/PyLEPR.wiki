@@ -3,17 +3,17 @@
 |-
 | Not Specified || No laboratory information available || N/A
 |-
-| AMNH || Department of Earth and Planetary Sciences, American Museum of Natural History || https://ror.org/03thb3e06
+| AMNH || Department of Earth and Planetary Sciences,<br />American Museum of Natural History || https://ror.org/03thb3e06
 |-
-| Arizona State University || School of Earth and Space Exploration, Arizona State University || https://ror.org/03efmqc40
+| Arizona State University || School of Earth and Space Exploration,<br />Arizona State University || https://ror.org/03efmqc40
 |-
-| Australian National University || Research School of Earth Science, Australian National University || https://ror.org/019wvm592
+| Australian National University || Research School of Earth Science,<br />Australian National University || https://ror.org/019wvm592
 |-
-| BNL || National Synchrotron Light Source, Brookhaven National Laboratory || https://ror.org/02ex6cf31
+| BNL || National Synchrotron Light Source,<br />Brookhaven National Laboratory || https://ror.org/02ex6cf31
 |-
-| Boston University || Department of Earth & Environment, Boston University || https://ror.org/05qwgg493
+| Boston University || Department of Earth & Environment,<br />Boston University || https://ror.org/05qwgg493
 |-
-| Brown University || Department of Earth, Environmental and Planetary Sciences, Brown University || https://ror.org/05gq02987
+| Brown University || Department of Earth, Environmental and Planetary Sciences,<br />Brown University || https://ror.org/05gq02987
 |-
 | Caltech || Division of Geological and Planetary Sciences, California Institute of Technology || https://ror.org/05dxps055
 |-
