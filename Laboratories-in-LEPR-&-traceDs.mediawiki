@@ -67,7 +67,7 @@
 |-
 | IPGP || Laboratoire de Géochimie des Isotopes Stables, Institut de Physique du Globe de Paris || https://ror.org/004gzqz66
 |-
-| IRAMIS || Laboratory for Light Element Studies (Laboratoire d'Etude des ElÃ©ments LÃ©gers (LEEL)), SIS2M, CEA, Saclay, France || https://ror.org/00cch2r34
+| IRAMIS || Laboratoire d'Etude des Eléments Légers, Institut Rayonnement-Matière de Saclay || https://ror.org/00cch2r34
 |-
 | ISTO || Institut des Sciences de la Terre d'Orléans, Université d'Orléans || https://ror.org/02t2hg116
 |-
