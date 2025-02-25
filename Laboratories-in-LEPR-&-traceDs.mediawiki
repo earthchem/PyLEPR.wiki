@@ -55,7 +55,7 @@
 |-
 | Ibaraki University || Department of Regional and Environmental Science,<br />Ibaraki University || https://ror.org/00sjd5653
 |-
-| IEM RAS || Institute of Experimentla Mineralogy,<br />Russian Academy of Sciences || https://ror.org/01831n272
+| IEM RAS || Institute of Experimental Mineralogy,<br />Russian Academy of Sciences || https://ror.org/01831n272
 |-
 | IGCAS || Institute of Geochemistry,<br />Chinese Academy of Sciences, Guiyangv || https://ror.org/049d6bh38
 |-
