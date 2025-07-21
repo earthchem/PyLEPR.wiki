@@ -689,13 +689,13 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | Pyroxene
 | 0
 |-
-|
+| (Clinopyroxene)
 | (4206)
 | cpx
 | Clinopyroxene
 | 5522
 |-
-|
+| (Orthopyroxene)
 | (2105)
 | opx
 | Orthopyroxene
