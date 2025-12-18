@@ -18,8 +18,12 @@ This tab includes the basic experimental conditions and links to other tabs with
 * The IGSN (Column C) is optional. We hope that in the future experimental charges can be registered with SESAR directly from the ExPetDB upload, but for now they would need to be registered via the MySESAR application at geosamples.org.
 * There should be a unique Device code (Column G) for each combination of device type (e.g. piston cylinder), instrument and laboratory. The experimental device details will be entered on tab 5. If all the experiments were conducted on the same instrument, only one code is needed but you will still need to include that code on tab 5 (Column A).
 
+![Screenshot of Experiments tab illustrating many-to-many link](https://github.com/earthchem/PyLEPR/blob/main/assets/Expt2BulkStarting.png)
+
 ### 3 Bulk (Starting Materials)
 This tab is for the a description of the starting materials, one row per unique name, and the bulk composition if available. Usually compositional information for the starting material will include the major elements as well as the trace elements. Alternatively mixtures of minerals can be input in a similar way to how the modes of the Run Products can be reported (see the next tab). Each element should have a code for the method of analysis and units (e.g. wt % or ppm).  Information on the analytical method and standard used for each element will be added, if known, will be entered on tabs 8 and 9 respectively.
+
+![Screenshot of Bulk (Starting Materials) tab illustrating many-to-many link](https://github.com/earthchem/PyLEPR/blob/main/assets/BulkStarting2Expt.png)
 
 ### 4 Bulk (Run Products)
 This tab should have one row per experiment and include a list of the run products using abbreviations from the [Phases in LEPR & traceDs](https://github.com/earthchem/PyLEPR/wiki/Phases-in-LEPR-&-traceDs) list linked on the right. Optionally, the modes may be included with Phase abbreviations (e.g. "cpx") in the place of parameters (e.g. "SiO2") in Row 2. Or if the bulk run product was analyzed (e.g. to assess Fe loss) then the composition can be entered here.
