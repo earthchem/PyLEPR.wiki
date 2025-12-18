@@ -31,7 +31,7 @@ This tab should have one row per experiment and include a list of the run produc
 ### 5 Primary Device Metadata
 This tab contains information for each experimental set up, whereas the next tab contains runtime details for each experiment or groups of experiments. There should be one row for each combination of instrument, laboratory and cell configuration / materials. Temperature and Pressure uncertainties can be entered here or on tab 6, as appropriate.
 
-### 6 Device-specific Meteadata
+### 6 Device-specific Metadata
 This tab contains runtime details for each experiment or groups of experiments, including temperature or pressure evolution. The idea is to minimize unnecessary duplication of metadata, so enter just enough information to distinguish different groups of experiments. For example:
 * If all experiments are raised to a particular temperature T1 initially but a variety of experimental run temperatures are used then input T1 in Column D and leave Column G blank (T2 will be entered per experiment on tab 2, Column I instead).
 * Another example might be piston cylinder experiments where the pressure is held, say, 0.2 GPa above the final target pressure for each experiment during heating (the so-called 'hot' piston-out technique); in this case, enter 0.2 GPa for the pressure delta in Column I and leave Columns J and K blank (run pressures will be listed on tab 2 Column J).
