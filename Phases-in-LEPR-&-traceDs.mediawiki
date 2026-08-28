@@ -6,166 +6,139 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 
 {| class="wikitable"
 ! Phase Group
-! Data records
 ! Abbreviation
 ! Description
-! Occurrences
+! mindat.org 
 |-
 | Amphibole
-| 556
 | amph
 | Amphibole
-| 959
+| https://www.mindat.org/min-27280.html
 |-
-|
 |
 | rich
 | Richterite
-| 8
+| https://www.mindat.org/min-3416.html
 |-
-|
 |
 | trm
 | Tremolite
-| 1
+| https://www.mindat.org/min-4011.html
 |-
 | Anhydrite
-| 0
 | anhy
 | Anhydrite
-| 12
+| https://www.mindat.org/min-234.html
 |-
 | Anhydrous B
-| 2
 | anhyB
 | Anhydrous B
-| 7
+| <I>not in mindat yet</I>
 |-
 | Apatite
-| 97
 | ap
 | Apatite
-| 219
+| https://www.mindat.org/min-29229.html
 |-
 | Armalcolite
-| 11
 | armc
 | Armalcolite
-| 9
+| https://www.mindat.org/min-341.html
 |-
-|
 |
 | fpsb
 | Ferropseudobrookite
-| 4
+| https://www.mindat.org/min-40282.html
 |-
-|
 |
 | karr
 | Karrooite
-| 1
+| https://www.mindat.org/min-29173.html
 |-
 | Biotite
-| 214
 | bi
 | Biotite
-| 616
+| https://www.mindat.org/min-29173.html
 |-
-|
 |
 | phl
 | Phlogopite
-| 36
+| https://www.mindat.org/min-3193.html
 |-
 | Bridgmanite
-| 39
 | mgpv
 | Bridgmanite
-| 53
+| https://www.mindat.org/min-45900.html
 |-
 | Ca3Al10O18
-| 0
 | c3a5
 | Ca3Al10O18
-| 0
+| 
 |-
 | Ca3Al2O6
-| 0
 | c3a
 | Ca3Al2O6
-| 0
+| 
 |-
 | Ca3Al2SiO8
-| 0
 | c3as
 | Ca3Al2SiO8
-| 0
+|
 |-
 | Ca3SiO5
-| 0
 | c3s
 | Ca3SiO5
-| 0
+|
 |-
 | Ca5Al6O14
-| 0
 | c5a3
 | Ca5Al6O14
-| 0
+|
 |-
 | CaAl2O4
-| 0
 | ca
 | CaAl2O4
-| 0
+|
 |-
 | CaAl2SiO6
-| 5
 | cas
 | CaAl2SiO6
-| 8
+|
 |-
 | CaAl4O7
-| 0
 | ca2
 | CaAl4O7
-| 0
+|
 |-
 | CaAl4Si2O11
-| 3
 | cal4si2
 | CaAl4Si2O11
-| 3
+|
 |-
 | Calcium disilicate
-| 0
 | c2s2
 | Calcium disilicate
-| 0
+|
 |-
 | Calcium orthosilicate
-| 0
 | c2s
 | Calcium orthosilicate
-| 0
+|
 |-
 | Calcium orthosilicate
-| 0
 | ca2s
 | Calcium orthosilicate
-| 0
+|
 |-
 | Carbonate
-| 30
 | carb
 | Carbonate
-| 40
-|-
 |
+|-
 |
 | mag
 | Magnesite
-| 9
+| https://www.mindat.org/min-2482.html
 |-
 | Carnegieite
 | 0
