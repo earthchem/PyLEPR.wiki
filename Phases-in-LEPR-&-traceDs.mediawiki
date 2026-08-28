@@ -120,10 +120,10 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 |
 |-
 | CaAl2SiO6
-|
+| Ks
 | cas
 | CaAl2SiO6
-|
+| https://www.mindat.org/min-39329.html
 |-
 | CaAl4O7
 |
@@ -174,10 +174,10 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 |-
 | CaSi perovskite
-| 
+| Dvm
 | capv
 | CaSi perovskite
-| 
+| https://www.mindat.org/min-55255.html
 |-
 | Chevkinite
 | 
@@ -684,10 +684,10 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 |-
 | Pyroxene
-| 
+| Px
 | pyx
 | Pyroxene
-| 
+| https://www.mindat.org/min-27281.html
 |-
 | (Clinopyroxene)
 | ()
