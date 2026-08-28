@@ -36,7 +36,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-234.html
 |-
 | Anhydrous B
-|
+| N/A
 | anhyB
 | Anhydrous B
 | <I>not in mindat.org yet</I>
@@ -146,12 +146,6 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | Calcium orthosilicate
 |
 | c2s
-| Calcium orthosilicate
-|
-|-
-| Calcium orthosilicate
-|
-| ca2s
 | Calcium orthosilicate
 |
 |-
