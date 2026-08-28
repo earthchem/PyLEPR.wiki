@@ -119,7 +119,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | CaAl2O4
 |
 |-
-| CaAl2SiO6
+| CaAl2SiO6 (Kushiroite)
 | Ks
 | cas
 | CaAl2SiO6
@@ -167,7 +167,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | Carnegieite
 | 
 |-
-| CaSi perovskite
+| CaSi perovskite (Davemaoite)
 | Dvm
 | capv
 | CaSi perovskite
