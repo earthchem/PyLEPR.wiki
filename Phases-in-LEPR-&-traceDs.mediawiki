@@ -18,19 +18,19 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-27280.html
 |-
 |
-| 
+| Act
 | rich
 | Richterite
 | https://www.mindat.org/min-3416.html
 |-
 |
-|
+| Tr
 | trm
 | Tremolite
 | https://www.mindat.org/min-4011.html
 |-
 | Anhydrite
-|
+| Anh
 | anhy
 | Anhydrite
 | https://www.mindat.org/min-234.html
@@ -42,43 +42,43 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | <I>not in mindat.org yet</I>
 |-
 | Apatite
-|
+| Ap
 | ap
 | Apatite
 | https://www.mindat.org/min-29229.html
 |-
 | Armalcolite
-|
+| Arm
 | armc
 | Armalcolite
 | https://www.mindat.org/min-341.html
 |-
 |
-|
+| Fpbk
 | fpsb
 | Ferropseudobrookite
 | https://www.mindat.org/min-40282.html
 |-
 |
-|
+| N/A (synthetic)
 | karr
 | Karrooite
 | https://www.mindat.org/min-29173.html
 |-
 | Biotite
-|
+| Bt
 | bi
 | Biotite
 | https://www.mindat.org/min-677.html
 |-
 |
-|
+| Phl
 | phl
 | Phlogopite
 | https://www.mindat.org/min-3193.html
 |-
 | Bridgmanite
-|
+| Bdm
 | mgpv
 | Bridgmanite
 | https://www.mindat.org/min-45900.html
@@ -150,22 +150,22 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 |
 |-
 | Carbonate
-|
+| N/A
 | carb
 | Carbonate
-|
+| https://www.mindat.org/min-47872.html
 |-
 |
-|
+| Mgs
 | mag
 | Magnesite
 | https://www.mindat.org/min-2482.html
 |-
 | Carnegieite
-| 
+| N/A
 | carn
 | Carnegieite
-| 
+| https://www.mindat.org/min-9321.html
 |-
 | CaSi perovskite (Davemaoite)
 | Dvm
@@ -174,28 +174,28 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-55255.html
 |-
 | Chevkinite
-| 
+| Cvk
 | chevk
 | Chevkinite
-| 
+| https://www.mindat.org/min-999.html
 |-
 | Chlorite
-| 
+| Chl
 | chl
 | Chlorite
-| 
+| https://www.mindat.org/min-11468.html
 |-
-| Clay
-| 
+| Clays
+| N/A
 | clay
-| Clay
-| 
+| Clays
+| https://www.mindat.org/min-49430.html
 |-
 | Clinohumite
-| 
+| Chu
 | chm
 | Clinohumite
-| 
+| https://www.mindat.org/min-1077.html
 |-
 | Coesite
 | 
