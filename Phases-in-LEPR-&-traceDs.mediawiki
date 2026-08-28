@@ -9,7 +9,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 ! IMA CNMNC Symbol
 ! ExPetDB Abbreviation
 ! Description
-! mindat.org
+! Mindat.org
 |-
 | Amphibole
 | Amp
@@ -39,7 +39,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 |
 | anhyB
 | Anhydrous B
-| <I>not in mindat yet</I>
+| <I>not in mindat.org yet</I>
 |-
 | Apatite
 |
