@@ -6,871 +6,898 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 
 {| class="wikitable"
 ! Phase Group
-! Abbreviation
+! IMA CNMNC Symbol
+! ExPetDB Abbreviation
 ! Description
-! mindat.org 
+! mindat.org
 |-
 | Amphibole
+| Amp
 | amph
 | Amphibole
 | https://www.mindat.org/min-27280.html
 |-
 |
+| 
 | rich
 | Richterite
 | https://www.mindat.org/min-3416.html
 |-
+|
 |
 | trm
 | Tremolite
 | https://www.mindat.org/min-4011.html
 |-
 | Anhydrite
+|
 | anhy
 | Anhydrite
 | https://www.mindat.org/min-234.html
 |-
 | Anhydrous B
+|
 | anhyB
 | Anhydrous B
 | <I>not in mindat yet</I>
 |-
 | Apatite
+|
 | ap
 | Apatite
 | https://www.mindat.org/min-29229.html
 |-
 | Armalcolite
+|
 | armc
 | Armalcolite
 | https://www.mindat.org/min-341.html
 |-
+|
 |
 | fpsb
 | Ferropseudobrookite
 | https://www.mindat.org/min-40282.html
 |-
 |
+|
 | karr
 | Karrooite
 | https://www.mindat.org/min-29173.html
 |-
 | Biotite
+|
 | bi
 | Biotite
 | https://www.mindat.org/min-29173.html
 |-
+|
 |
 | phl
 | Phlogopite
 | https://www.mindat.org/min-3193.html
 |-
 | Bridgmanite
+|
 | mgpv
 | Bridgmanite
 | https://www.mindat.org/min-45900.html
 |-
 | Ca3Al10O18
+|
 | c3a5
 | Ca3Al10O18
 | 
 |-
 | Ca3Al2O6
+|
 | c3a
 | Ca3Al2O6
 | 
 |-
 | Ca3Al2SiO8
+|
 | c3as
 | Ca3Al2SiO8
 |
 |-
 | Ca3SiO5
+|
 | c3s
 | Ca3SiO5
 |
 |-
 | Ca5Al6O14
+|
 | c5a3
 | Ca5Al6O14
 |
 |-
 | CaAl2O4
+|
 | ca
 | CaAl2O4
 |
 |-
 | CaAl2SiO6
+|
 | cas
 | CaAl2SiO6
 |
 |-
 | CaAl4O7
+|
 | ca2
 | CaAl4O7
 |
 |-
 | CaAl4Si2O11
+|
 | cal4si2
 | CaAl4Si2O11
 |
 |-
 | Calcium disilicate
+|
 | c2s2
 | Calcium disilicate
 |
 |-
 | Calcium orthosilicate
+|
 | c2s
 | Calcium orthosilicate
 |
 |-
 | Calcium orthosilicate
+|
 | ca2s
 | Calcium orthosilicate
 |
 |-
 | Carbonate
+|
 | carb
 | Carbonate
 |
 |-
+|
 |
 | mag
 | Magnesite
 | https://www.mindat.org/min-2482.html
 |-
 | Carnegieite
-| 0
+| 
 | carn
 | Carnegieite
-| 108
+| 
 |-
 | CaSi perovskite
-| 38
+| 
 | capv
 | CaSi perovskite
-| 70
+| 
 |-
 | Chevkinite
-| 3
+| 
 | chevk
 | Chevkinite
-| 26
+| 
 |-
 | Chlorite
-| 0
+| 
 | chl
 | Chlorite
-| 1
+| 
 |-
 | Clay
-| 1
+| 
 | clay
 | Clay
-| 1
+| 
 |-
 | Clinohumite
-| 1
+| 
 | chm
 | Clinohumite
-| 3
+| 
 |-
 | Coesite
-| 5
+| 
 | coe
 | Coesite
-| 117
+| 
 |-
 | Cohenite
-| 6
+| 
 | coh
 | Cohenite
-| 6
+| 
 |-
 | Cordierite
-| 20
+| 
 | crd
 | Cordierite
-| 18
+| 
 |-
 | Corundum
-| 90
+| 
 | cor
 | Corundum
-| 132
+| 
 |-
 | Cristobalite
-| 30
+| 
 | crst
 | Cristobalite
-| 41
+| 
 |-
 | Epidote
-| 43
+| 
 | ep
 | Epidote
-| 57
+| 
 |-
 |
 |
 | all
 | Allanite
-| 19
+| 
 |-
 |
 |
 | zo
 | Zoisite
-| 52
+| 
 |-
 | Eskolaite
-| 36
+| 
 | esk
 | Eskolaite
-| 36
+| 
 |-
 | Ferrobustamite
-| 1
+| 
 | fb
 | Ferrobustamite
-| 1
+| 
 |-
 | Ferropericlase
-| 85
+| 
 | mw
 | Ferropericlase
-| 87
+| 
 |-
 | Fluid
-| 3867
+| 
 | fl
 | Fluid
-| 3323
+| 
 |-
 |
 |
 | vap
 | Vapor
-| 17
+| 
 |-
 |
 |
 | brine
 | Brine
-| 8
+| 
 |-
 |
 |
 | h2o
 | Aqueous Fluid
-| 29
+| 
 |-
 |
 |
 | hcl
 | Hydrochloric Acid
-| 2
+| 
 |-
 |
 |
 | co2
 | CO2 vapor
-| 0
+| 
 |-
 | Garnet
-| 1956
+| 
 | gt
 | Garnet
-| 2303
+| 
 |-
 |
 |
 | py
 | Pyrope
-| 2
+| 
 |-
 |
 |
 | maj
 | Majorite
-| 0
+| 
 |-
 | Halide
-| 0
+| 
 | salt
 | Halide
-| 5
+| 
 |-
 |
 |
 | flu
 | Fluorite
-| 0
+| 
 |-
 |
 |
 | hal
 | Halite
-| 0
+| 
 |-
 |
 |
 | metf
 | Metal Fluoride
-| 4
+| 
 |-
 |
 |
 | metcl
 | Metal Chloride
-| 10
+| 
 |-
 | Hibonite
-| 0
+| 
 | hib
 | Hibonite
-| 0
+| 
 |-
 | Hollandite
-| 10
+| 
 | hol
 | Hollandite
-| 11
+| 
 |-
 | K2Ca2Si6O15
-| 0
+| 
 | kc2s6
 | K2Ca2Si6O15
-| 0
+| 
 |-
 | K2Ca2Si9O21
-| 0
+| 
 | kc2s9
 | K2Ca2Si9O21
-| 0
+| 
 |-
 | K2Ca3Si6O16
-| 0
+| 
 | kc3s6
 | K2Ca3Si6O16
-| 0
+| 
 |-
 | K2CaSiO4
-| 0
+| 
 | kcs
 | K2CaSiO4
-| 0
+| 
 |-
 | K4CaSi3O9
-| 0
+| 
 | k2cs3
 | K4CaSi3O9
-| 0
+| 
 |-
 | K4CaSi6O15
-| 0
+| 
 | k2cs6
 | K4CaSi6O15
-| 0
+| 
 |-
 | K8CaSi10O25
-| 0
+| 
 | k4cs10
 | K8CaSi10O25
-| 0
+| 
 |-
 | Kalsilite
-| 36
+| 
 | kal
 | Kalsilite
-| 0
+| 
 |-
 |
 |
 | kalh
 | Hexagonal kalsilite
-| 25
+| 
 |-
 |
 |
 | kalo
 | Orthorhombic kalsilite
-| 20
+| 
 |-
 | Kyanite
-| 78
+| 
 | ky
 | Kyanite
-| 250
+| 
 |-
 | Leucite
-| 241
+| 
 | leuc
 | Leucite
-| 262
+| 
 |-
 | Lime
-| 0
+| 
 | cao
 | Lime
-| 0
+| 
 |-
 | Liquid
-| 14587
+| 
 | liq
 | Liquid
-| 16750
+| 
 |-
 |
 |
 | liqc
 | Carbonatite melt
-| 69
+| 
 |-
 | Melilite
-| 71
+| 
 | mel
 | Melilite
-| 50
+| 
 |-
 |
 |
 | geh
 | Gehlenite
-| 0
+| 
 |-
 |
 |
 | aker
 | Akermanite
-| 0
+| 
 |-
 | Merwinite
-| 2
+| 
 | merw
 | Merwinite
-| 2
+| 
 |-
 | Metal
-| 368
+| 
 | met
 | Metal
-| 250
+| 
 |-
 |
 |
 | au
 | Gold
-| 27
+| 
 |-
 |
 |
 | fe
 | Iron
-| 13
+| 
 |-
 | Metal liquid
-| 272
+| 
 | liqm
 | Metal liquid
-| 393
+| 
 |-
 | Monazite
-| 45
+| 
 | monz
 | Monazite
-| 54
+| 
 |-
 | Montdorite
-| 1
+| 
 | montd
 | Montdorite
-| 1
+| 
 |-
 | Mullite
-| 46
+| 
 | mul
 | Mullite
-| 90
+| 
 |-
 | Muscovite
-| 11
+| 
 | ms
 | Muscovite
-| 66
+| 
 |-
 | Na-aluminate Ca-ferrite type
-| 2
+| 
 | cf
 | Na-aluminate Ca-ferrite type
-| 2
+| 
 |-
 | Na-K-rich aluminosilicate
-| 3
+| 
 | nals
 | Na-K-rich aluminosilicate
-| 7
+| 
 |-
 | Na2Ca2Si3O9
-| 0
+| 
 | nc2s3
 | Na2Ca2Si3O9
-| 0
+| 
 |-
 | Na2Ca3Si6O16
-| 0
+| 
 | nc3s6
 | Na2Ca3Si6O16
-| 0
+| 
 |-
 | Na4CaSi3O9
-| 0
+| 
 | n2cs3
 | Na4CaSi3O9
-| 0
+| 
 |-
 | NaAl9O14
-| 0
+| 
 | naal9
 | NaAl9O14
-| 0
+| 
 |-
 | NaAlO2
-| 0
+| 
 | na
 | NaAlO2
-| 0
+| 
 |-
 | Nepheline
-| 87
+| 
 | neph
 | Nepheline
-| 100
+| 
 |-
 | Olivine
-| 4076
+| 
 | ol
 | Olivine
-| 5392
+| 
 |-
 |
 |
 | fay
 | Fayalite
-| 2
+| 
 |-
 |
 |
 | for
 | Forsterite
-| 4
+| 
 |-
 | Oxide
-| 443
+| 
 | ox
 | Oxide
-| 264
+| 
 |-
 |
 |
 | ilm
 | Ilmenite
-| 696
+| 
 |-
 |
 |
 | ak
 | Akimotoite
-| 4
+| 
 |-
 |
 |
 | hem
 | Hematite
-| 19
+| 
 |-
 | Periclase
-| 0
+| 
 | per
 | Periclase
-| 35
+| 
 |-
 | Perovskite
-| 73
+| 
 | pv
 | Perovskite
-| 81
+| 
 |-
 | Phase B
-| 0
+| 
 | phsB
 | Phase B
-| 0
+| 
 |-
 | Phase E
-| 0
+| 
 | phsE
 | Phase E
-| 2
+| 
 |-
 | Phase F
-| 1
+| 
 | phsF
 | Phase F
-| 1
+| 
 |-
 | Plagioclase
-| 2822
+| 
 | plag
 | Plagioclase
-| 4123
+| 
 |-
 |
 |
 | an
 | Anorthite
-| 136
+| 
 |-
 | Potassium disilicate
-| 111
+| 
 | kdi
 | Potassium disilicate
-| 116
+| 
 |-
 | Potassium feldspar
-| 232
+| 
 | kfs
 | Potassium feldspar
-| 611
+| 
 |-
 | Potassium metasilicate
-| 5
+| 
 | kmeta
 | Potassium metasilicate
-| 5
+| 
 |-
 | Potassium tetrasilicate
-| 42
+| 
 | ktetr
 | Potassium tetrasilicate
-| 45
+| 
 |-
 | Pyroxene
-| 6311
+| 
 | pyx
 | Pyroxene
-| 0
+| 
 |-
 | (Clinopyroxene)
-| (4206)
+| ()
 | cpx
 | Clinopyroxene
-| 5522
+| 
 |-
 | (Orthopyroxene)
-| (2105)
+| ()
 | opx
 | Orthopyroxene
-| 2987
+| 
 |-
 |
 |
 | lcpx
 | Low-Ca pyroxene
-| 0
+| 
 |-
 |
 |
 | pig
 | Pigeonite
-| 187
+| 
 |-
 |
 |
 | di
 | Diopside
-| 6
+| 
 |-
 |
 |
 | en
 | Enstatite
-| 5
+| 
 |-
 | Quartz
-| 108
+| 
 | qz
 | Quartz
-| 972
+| 
 |-
 | Rankinite
-| 0
+| 
 | rank
 | Rankinite
-| 0
+| 
 |-
 | Ringwoodite
-| 53
+| 
 | rgw
 | Ringwoodite
-| 57
+| 
 |-
 | Rutile
-| 76
+| 
 | rut
 | Rutile
-| 218
+| 
 |-
 | Scapolite
-| 9
+| 
 | sc
 | Scapolite
-| 9
+| 
 |-
 | Sillimanite
-| 7
+| 
 | sil
 | Sillimanite
-| 57
+| 
 |-
 | Sodalite
-| 8
+| 
 | sod
 | Sodalite
-| 0
+| 
 |-
 |
 |
 | ha
 | Hauyne
-| 9
+| 
 |-
 | Sodium disilicate
-| 0
+| 
 | nadi
 | Sodium disilicate
-| 50
+| 
 |-
 | Sodium metasilicate
-| 0
+| 
 | namt
 | Sodium metasilicate
-| 40
+| 
 |-
 | Sodium orthosilicate
-| 0
+| 
 | naor
 | Sodium orthosilicate
-| 11
+| 
 |-
 | Spinel
-| 1991
+| 
 | spn
 | Spinel
-| 3686
+| 
 |-
 |
 |
 | crmt
 | Chromite
-| 1
+| 
 |-
 |
 |
 | mgt
 | Magnetite
-| 36
+| 
 |-
 |
 |
 | uv
 | Ulvospinel
-| 0
+| 
 |-
 |
 |
 | tmg
 | Titanomagnetite
-| 26
+| 
 |-
 | Staurolite
-| 6
+| 
 | st
 | Staurolite
-| 10
+| 
 |-
 | Stishovite
-| 19
+| 
 | stis
 | Stishovite
-| 69
+| 
 |-
 | Sulfide
-| 57
+| 
 | sul
 | Sulfide
-| 59
+| 
 |-
 | Sulfide liquid
-| 93
+| 
 | liqs
 | Sulfide liquid
-| 104
+| 
 |-
 | Superhydrous B
-| 2
+| 
 | supB
 | Superhydrous B
-| 2
+| 
 |-
 | Talc
-| 1
+| 
 | tc
 | Talc
-| 5
+| 
 |-
 | Ti-Si composition
-| 1
+| 
 | tisi
 | Ti-Si composition
-| 1
+| 
 |-
 | Titanite
-| 80
+| 
 | tit
 | Titanite
-| 112
+| 
 |-
 | Tridymite
-| 74
+| 
 | trid
 | Tridymite
-| 123
+| 
 |-
 | Wadsleyite
-| 15
+| 
 | wads
 | Wadsleyite
-| 22
+| 
 |-
 | Whitlockite
-| 62
+| 
 | wh
 | Whitlockite
-| 66
+| 
 |-
 | Wollastonite
-| 1
+| 
 | wo
 | Wollastonite
-| 9
+| 
 |-
 | Zircon
-| 88
+| 
 | zr
 | Zircon
-| 99
+| 
 |}
 
 ----
