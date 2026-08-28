@@ -198,34 +198,34 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-1077.html
 |-
 | Coesite
-| 
+| Coe
 | coe
 | Coesite
-| 
+| https://www.mindat.org/min-1104.html
 |-
 | Cohenite
-| 
+| Coh
 | coh
 | Cohenite
-| 
+| https://www.mindat.org/min-1107.html
 |-
 | Cordierite
-| 
+| Crd
 | crd
 | Cordierite
-| 
+| https://www.mindat.org/min-1128.html
 |-
 | Corundum
-| 
+| Crn
 | cor
 | Corundum
-| 
+| https://www.mindat.org/min-1136.html
 |-
 | Cristobalite
-| 
+| Crs
 | crst
 | Cristobalite
-| 
+| https://www.mindat.org/min-1155.html
 |-
 | Epidote
 | 
