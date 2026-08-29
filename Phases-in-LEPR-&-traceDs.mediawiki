@@ -564,58 +564,58 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-2880.html
 |-
 | Olivine
-| 
+| Ol
 | ol
 | Olivine
-| 
+| https://www.mindat.org/min-2983.html
 |-
 |
-|
+| Fa
 | fay
 | Fayalite
-| 
+| https://www.mindat.org/min-1458.html
 |-
 |
-|
+| 
 | for
 | Forsterite
-| 
+| https://www.mindat.org/min-1584.html
 |-
-| Oxide
-| 
+| Oxides
+| N/A
 | ox
-| Oxide
-| 
+| Oxides
+| https://www.mindat.org/strunz.php?a=4
 |-
 |
-|
+| Ilm
 | ilm
 | Ilmenite
-| 
+| https://www.mindat.org/min-2013.html
 |-
 |
-|
+| Aki
 | ak
 | Akimotoite
-| 
+| https://www.mindat.org/min-6794.html
 |-
 |
-|
+| Hem
 | hem
 | Hematite
-| 
+| https://www.mindat.org/min-1856.html
 |-
 | Periclase
-| 
+| Per
 | per
 | Periclase
-| 
+| https://www.mindat.org/min-3161.html
 |-
 | Perovskite
-| 
+| Prv
 | pv
 | Perovskite
-| 
+| https://www.mindat.org/min-3166.html
 |-
 | Phase B
 | 
