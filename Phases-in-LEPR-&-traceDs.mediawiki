@@ -267,64 +267,64 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 | fl
 | Fluid
-| 
+| N/A
 |-
 |
 |
 | vap
 | Vapor
-| 
+| N/A
 |-
 |
 |
 | brine
 | Brine
-| 
+| N/A
 |-
 |
 |
 | h2o
 | Aqueous Fluid
-| 
+| N/A
 |-
 |
 |
 | hcl
 | Hydrochloric Acid
-| 
+| N/A
 |-
 |
 |
 | co2
 | CO2 vapor
-| 
+| N/A
 |-
 | Garnet
-| 
+| Grt
 | gt
 | Garnet
-| 
+| https://www.mindat.org/min-40954.html
 |-
 |
-|
+| Prp
 | py
 | Pyrope
-| 
+| https://www.mindat.org/min-3321.html
 |-
 |
-|
+| Maj
 | maj
 | Majorite
-| 
+| https://www.mindat.org/min-2546.html
 |-
 | Halide
 | 
 | salt
 | Halide
-| 
+| N/A
 |-
 |
-|
+| 
 | flu
 | Fluorite
 | 
