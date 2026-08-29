@@ -74,7 +74,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-40282.html
 |-
 |
-| N/A<br />(synthetic)
+| N/A
 | karr
 | Karrooite
 | https://www.mindat.org/min-29173.html
@@ -176,7 +176,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-2482.html
 |-
 | Carnegieite
-| N/A<br />(synthetic)
+| N/A
 | carn
 | Carnegieite
 | https://www.mindat.org/min-9321.html
@@ -272,7 +272,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-1511.html
 |-
 | Ferropericlase
-| Mws<br />(earthchem.org)
+| Mws<br />(EC)
 | mw
 | Ferropericlase
 | https://www.mindat.org/min-35903.html
@@ -685,14 +685,14 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | Pyroxene
 | https://www.mindat.org/min-27281.html
 |-
-| (Clinopyroxene)
-| (Cpx)
+| 
+| Cpx
 | cpx
 | Clinopyroxene
 | https://www.mindat.org/min-7522.html
 |-
-| (Orthopyroxene)
-| (Opx)
+| 
+| Opx
 | opx
 | Orthopyroxene
 | https://www.mindat.org/min-33223.html
@@ -899,6 +899,8 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 
 ----
 '''Notes'''
+* EC is the EarthChem Mineral Vocabulary List at https://earthchem.org/ecl/vocabularies#mineral-vocabulary-list
+
 * Chromite and Magnetite are listed with Spinel
 * Ferropericlase is synonymous with Magnesiowustite
 
