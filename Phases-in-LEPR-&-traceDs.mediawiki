@@ -411,7 +411,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 | kalo
 | Orthorhombic kalsilite
-| https://www.mindat.org/glossary/orthokalsilite
+| 
 |-
 | Kyanite
 | Ky
@@ -558,10 +558,10 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 |-
 | Nepheline
-| 
+| Nph
 | neph
 | Nepheline
-| 
+| https://www.mindat.org/min-2880.html
 |-
 | Olivine
 | 
