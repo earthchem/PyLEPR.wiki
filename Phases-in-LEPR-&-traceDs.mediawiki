@@ -176,7 +176,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-2482.html
 |-
 | Carnegieite
-| N/A
+| N/A (synthetic)
 | carn
 | Carnegieite
 | https://www.mindat.org/min-9321.html
@@ -335,7 +335,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 | salt
 | Halide
-| N/A
+| https://www.mindat.org/strunz.php?a=3
 |-
 |
 | Flr
@@ -368,7 +368,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-1897.html
 |-
 | Hollandite
-| 
+| Hol
 | hol
 | Hollandite
 | https://www.mindat.org/min-1921.html
@@ -422,10 +422,10 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-2142.html
 |-
 |
-| 
+| N/A
 | kalo
 | Orthorhombic kalsilite
-| 
+| https://www.mindat.org/glossary.php?s=orthokalsilite
 |-
 | Kyanite
 | Ky
@@ -485,7 +485,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 | met
 | Metal
-| N/A
+| https://www.mindat.org/strunz.php?a=1&b=A
 |-
 |
 |
@@ -590,7 +590,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-1458.html
 |-
 |
-| 
+| Fo
 | for
 | Forsterite
 | https://www.mindat.org/min-1584.html
@@ -632,22 +632,22 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-3166.html
 |-
 | Phase B
-| 
+| N/A
 | phsB
 | Phase B
-| 
+| <I>not in mindat.org yet</I>
 |-
 | Phase E
-| 
+| N/A
 | phsE
 | Phase E
-| 
+| <I>not in mindat.org yet</I>
 |-
 | Phase F
-| 
+| N/A
 | phsF
 | Phase F
-| 
+| <I>not in mindat.org yet</I>
 |-
 | Plagioclase
 | Pl
