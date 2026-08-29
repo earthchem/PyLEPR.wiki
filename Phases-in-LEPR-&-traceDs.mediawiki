@@ -17,7 +17,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | Alkali feldspar
 | https://www.mindat.org/min-118.html
 |-
-| Potassium feldspar
+| 
 | Kfs
 | kfs
 | Potassium feldspar
@@ -684,88 +684,88 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-27281.html
 |-
 | (Clinopyroxene)
-| ()
+| (Cpx)
 | cpx
 | Clinopyroxene
-| 
+| https://www.mindat.org/min-7522.html
 |-
 | (Orthopyroxene)
-| ()
+| (Opx)
 | opx
 | Orthopyroxene
-| 
+| https://www.mindat.org/min-33223.html
 |-
 |
-|
+| 
 | lcpx
 | Low-Ca pyroxene
-| 
+| https://www.mindat.org/min-47878.html
 |-
 |
-|
+| Pgt
 | pig
 | Pigeonite
-| 
+| https://www.mindat.org/min-3210.html
 |-
 |
-|
+| Di
 | di
 | Diopside
-| 
+| https://www.mindat.org/min-1294.html
 |-
 |
-|
+| En
 | en
 | Enstatite
-| 
+| https://www.mindat.org/min-1384.html
 |-
 | Quartz
-| 
+| Qz
 | qz
 | Quartz
-| 
+| https://www.mindat.org/min-3337.html
 |-
 | Rankinite
-| 
+| Rnk
 | rank
 | Rankinite
-| 
+| https://www.mindat.org/min-3363.html
 |-
 | Ringwoodite
-| 
+| Rwd
 | rgw
 | Ringwoodite
-| 
+| https://www.mindat.org/min-3421.html
 |-
 | Rutile
-| 
+| Rt
 | rut
 | Rutile
-| 
+| https://www.mindat.org/min-3486.html
 |-
 | Scapolite
-| 
+| Scp
 | sc
 | Scapolite
-| 
+| https://www.mindat.org/min-8778.html
 |-
 | Sillimanite
-| 
+| Sil
 | sil
 | Sillimanite
-| 
+| https://www.mindat.org/min-3662.html
 |-
 | Sodalite
-| 
+| Sdl
 | sod
 | Sodalite
-| 
+| https://www.mindat.org/min-3701.html
 |-
 |
-|
+| Hyn
 | ha
 | Hauyne
-| 
+| https://www.mindat.org/min-1833.html
 |-
 | Sodium disilicate
 | 
