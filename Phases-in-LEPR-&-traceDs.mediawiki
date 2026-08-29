@@ -228,40 +228,40 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-1155.html
 |-
 | Epidote
-| 
+| Ep
 | ep
 | Epidote
-| 
+| https://www.mindat.org/min-1389.html
 |-
 |
-|
+| Aln
 | all
 | Allanite
-| 
+| https://www.mindat.org/min-124.html
 |-
 |
-|
+| Zo
 | zo
 | Zoisite
-| 
+| https://www.mindat.org/min-4430.html
 |-
 | Eskolaite
-| 
+| Ask
 | esk
 | Eskolaite
-| 
+| https://www.mindat.org/min-1411.html
 |-
 | Ferrobustamite
-| 
+| Fbst
 | fb
 | Ferrobustamite
-| 
+| https://www.mindat.org/min-1511.html
 |-
 | Ferropericlase
-| 
+| Mws (earthchem.org)
 | mw
 | Ferropericlase
-| 
+| https://www.mindat.org/min-35903.html
 |-
 | Fluid
 | 
