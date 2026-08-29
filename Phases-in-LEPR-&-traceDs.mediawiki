@@ -272,7 +272,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-1511.html
 |-
 | Ferropericlase
-| Mws<br />(EC)
+| Mws (EC)
 | mw
 | Ferropericlase
 | https://www.mindat.org/min-35903.html
