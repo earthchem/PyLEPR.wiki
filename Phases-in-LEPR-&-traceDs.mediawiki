@@ -488,13 +488,13 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/strunz.php?a=1&b=A
 |-
 |
-|
+| Au
 | au
 | Gold
 | N/A
 |-
 |
-|
+| Fe
 | fe
 | Iron
 | N/A
