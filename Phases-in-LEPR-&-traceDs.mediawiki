@@ -8,7 +8,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 
 {| class="wikitable"
 ! Phase Group
-! IMA CNMNC Symbol
+! IMA CNMNC
 ! Abbreviation
 ! Description
 ! Mindat.org
@@ -74,7 +74,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-40282.html
 |-
 |
-| N/A (synthetic)
+| N/A<br />(synthetic)
 | karr
 | Karrooite
 | https://www.mindat.org/min-29173.html
@@ -176,7 +176,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-2482.html
 |-
 | Carnegieite
-| N/A (synthetic)
+| N/A<br />(synthetic)
 | carn
 | Carnegieite
 | https://www.mindat.org/min-9321.html
@@ -272,7 +272,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-1511.html
 |-
 | Ferropericlase
-| Mws (earthchem.org)
+| Mws<br />(earthchem.org)
 | mw
 | Ferropericlase
 | https://www.mindat.org/min-35903.html
