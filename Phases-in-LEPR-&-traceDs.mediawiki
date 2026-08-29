@@ -1,8 +1,10 @@
 Use the full name of the phase in the "Description" column for chemical analyses.
 
-The species abbreviations in the "Abbreviation" column can be used as parameters for mineral modes present in experimental run products (or the starting material). Any of these abbreviations can be followed by "error" or "_err" to indicate uncertainties. Enter a value of "x" to denote a species that is "present not quantified".
+The species abbreviations in the "ExPetDB Abbreviation" column can be used as parameters for mineral modes present in experimental run products (or the starting material). Any of these abbreviations can be followed by "error" or "_err" to indicate uncertainties. Enter a value of "x" to denote a species that is "present not quantified".
 
-If a phase or species name / abbreviation does not appear on the list below, please add a new Issue.
+Note: please use the abbreviations and names listed here (in columns 3 and 4), rather than the general EarthChem ones. They will be merged eventually. The Mindat.org and IMA CNMNC Symbol columns show how the planned mapping of the LEPR & traceDs phases (a few instances where symbols in column 2 are not IMA-approved are noted).
+
+If a phase or species name / abbreviation does not appear on the list below, please add a new Issue. If possible, include a link to the phase's Mindat.org page (not all synthetic phases have pages, but some do).
 
 {| class="wikitable"
 ! Phase Group
@@ -786,52 +788,52 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 |-
 | Spinel
-| 
+| Spl
 | spn
 | Spinel
-| 
+| https://www.mindat.org/min-3729.html
 |-
 |
-|
+| Chr
 | crmt
 | Chromite
-| 
+| https://www.mindat.org/min-1036.html
 |-
 |
-|
+| Mag
 | mgt
 | Magnetite
-| 
+| https://www.mindat.org/min-2538.html
 |-
 |
-|
+| Uspl
 | uv
 | Ulvospinel
-| 
+| https://www.mindat.org/min-4089.html
 |-
 |
-|
+| 
 | tmg
 | Titanomagnetite
-| 
+| https://www.mindat.org/min-10309.html
 |-
 | Staurolite
 | 
 | st
 | Staurolite
-| 
+| https://www.mindat.org/min-3753.html
 |-
 | Stishovite
-| 
+| Sti
 | stis
 | Stishovite
-| 
+| https://www.mindat.org/min-3790.html
 |-
 | Sulfide
 | 
 | sul
 | Sulfide
-| 
+| https://www.mindat.org/strunz.php?a=2
 |-
 | Sulfide liquid
 | 
@@ -843,60 +845,59 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 | supB
 | Superhydrous B
-| 
+| <I>not in mindat.org yet</I>
 |-
 | Talc
-| 
+| Tlc
 | tc
 | Talc
-| 
+| https://www.mindat.org/min-3875.html
 |-
-| Ti-Si composition
+| Ti-rich silicate
 | 
 | tisi
-| Ti-Si composition
-| 
+| Ti-rich silicate
+| N/A
 |-
 | Titanite
-| 
+| Ttn
 | tit
 | Titanite
-| 
+| https://www.mindat.org/min-3977.html
 |-
 | Tridymite
-| 
+| Trd
 | trid
 | Tridymite
-| 
+| https://www.mindat.org/min-4015.html
 |-
 | Wadsleyite
-| 
+| Wds
 | wads
 | Wadsleyite
-| 
+| https://www.mindat.org/min-4228.html
 |-
 | Whitlockite
-| 
+| Wht
 | wh
 | Whitlockite
-| 
+| https://www.mindat.org/min-4280.html
 |-
 | Wollastonite
-| 
+| Wo
 | wo
 | Wollastonite
-| 
+| https://www.mindat.org/min-4323.html
 |-
 | Zircon
-| 
+| Zrn
 | zr
 | Zircon
-| 
+| https://www.mindat.org/min-4421.html
 |}
 
 ----
 '''Notes'''
-
 * Chromite and Magnetite are listed with Spinel
 * Ferropericlase is synonymous with Magnesiowustite
 
