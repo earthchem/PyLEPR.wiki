@@ -11,6 +11,18 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 ! Description
 ! Mindat.org
 |-
+| Alkali feldspar
+| Afs
+| afs
+| Alkali feldspar
+| https://www.mindat.org/min-118.html
+|-
+| Potassium feldspar
+| Kfs
+| kfs
+| Potassium feldspar
+| https://www.mindat.org/min-9581.html
+|-
 | Amphibole
 | Amp
 | amph
@@ -636,27 +648,21 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 |-
 | Plagioclase
-| 
+| Pl
 | plag
 | Plagioclase
-| 
+| https://www.mindat.org/min-9264.html
 |-
 |
-|
+| An
 | an
 | Anorthite
-| 
+| https://www.mindat.org/min-246.html
 |-
 | Potassium disilicate
 | 
 | kdi
 | Potassium disilicate
-| 
-|-
-| Potassium feldspar
-| 
-| kfs
-| Potassium feldspar
 | 
 |-
 | Potassium metasilicate
