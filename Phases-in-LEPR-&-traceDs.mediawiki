@@ -131,11 +131,11 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | CaAl4O7
 |
 |-
-| CaAl4Si2O11
-|
+| CaAl4Si2O11 (Donwilhelmsite)
+| Dwh
 | cal4si2
 | CaAl4Si2O11
-|
+| https://www.mindat.org/min-53358.html
 |-
 | Calcium disilicate
 |
@@ -324,40 +324,40 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | N/A
 |-
 |
-| 
+| Flr
 | flu
 | Fluorite
-| 
+| https://www.mindat.org/min-1576.html
 |-
 |
-|
+| Hl
 | hal
 | Halite
-| 
+| https://www.mindat.org/min-1804.html
 |-
 |
-|
+| 
 | metf
 | Metal Fluoride
-| 
+| N/A
 |-
 |
 |
 | metcl
 | Metal Chloride
-| 
+| N/A
 |-
 | Hibonite
-| 
+| Hbn
 | hib
 | Hibonite
-| 
+| https://www.mindat.org/min-1897.html
 |-
 | Hollandite
 | 
 | hol
 | Hollandite
-| 
+| https://www.mindat.org/min-1921.html
 |-
 | K2Ca2Si6O15
 | 
@@ -402,124 +402,118 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | 
 |-
 | Kalsilite
-| 
+| Kls
 | kal
 | Kalsilite
-| 
+| https://www.mindat.org/min-2142.html
 |-
 |
-|
-| kalh
-| Hexagonal kalsilite
 | 
-|-
-|
-|
 | kalo
 | Orthorhombic kalsilite
-| 
+| https://www.mindat.org/glossary/orthokalsilite
 |-
 | Kyanite
-| 
+| Ky
 | ky
 | Kyanite
-| 
+| https://www.mindat.org/min-2303.html
 |-
 | Leucite
-| 
+| Let
 | leuc
 | Leucite
-| 
+| https://www.mindat.org/min-2465.html
 |-
 | Lime
-| 
+| Lm
 | cao
 | Lime
-| 
+| https://www.mindat.org/min-2401.html
 |-
 | Liquid
 | 
 | liq
 | Liquid
-| 
+| N/A
 |-
 |
 |
 | liqc
 | Carbonatite melt
-| 
+| N/A
 |-
 | Melilite
-| 
+| Mll
 | mel
 | Melilite
-| 
+| https://www.mindat.org/min-2635.html
 |-
 |
-|
+| Gh
 | geh
 | Gehlenite
-| 
+| https://www.mindat.org/min-1668.html
 |-
 |
-|
+| Åk
 | aker
 | Akermanite
-| 
+| https://www.mindat.org/min-70.html
 |-
 | Merwinite
-| 
+| Mw
 | merw
 | Merwinite
-| 
+| https://www.mindat.org/min-2656.html
 |-
 | Metal
 | 
 | met
 | Metal
-| 
+| N/A
 |-
 |
 |
 | au
 | Gold
-| 
+| N/A
 |-
 |
 |
 | fe
 | Iron
-| 
+| N/A
 |-
 | Metal liquid
 | 
 | liqm
 | Metal liquid
-| 
+| N/A
 |-
 | Monazite
-| 
+| Mnz
 | monz
 | Monazite
-| 
+| https://www.mindat.org/min-471267.html
 |-
 | Montdorite
-| 
+| Mdr
 | montd
 | Montdorite
-| 
+| https://www.mindat.org/min-2762.html
 |-
 | Mullite
-| 
+| Mul
 | mul
 | Mullite
-| 
+| https://www.mindat.org/min-2806.html
 |-
 | Muscovite
-| 
+| Ms
 | ms
 | Muscovite
-| 
+| https://www.mindat.org/min-2815.html
 |-
 | Na-aluminate Ca-ferrite type
 | 
