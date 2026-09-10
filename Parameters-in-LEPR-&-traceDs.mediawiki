@@ -3,7 +3,7 @@ Any of these names can be followed by "error" or "_err" to indicate uncertaintie
 On either of the Bulk tabs, abbreviations from the Phases list can be entered as parameters to denote mineral modes.
 
 {| class="wikitable"
-! name !! description !! mw !! ''' ''' !! name !! description !! mv
+! name !! description !! mw !! ''' ''' !! name !! description !! mw
 |-
 | SiO2 || silica oxide || 60.0843 || ''' ''' || Si || silica || 28.0855
 |-
