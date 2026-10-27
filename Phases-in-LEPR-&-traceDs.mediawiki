@@ -787,7 +787,13 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | Sodium orthosilicate
 | 
 |-
+| Spinel (Group)
+| 
+| spn
 | Spinel
+| https://www.mindat.org/min-52865.html
+|-
+| 
 | Spl
 | spn
 | Spinel
