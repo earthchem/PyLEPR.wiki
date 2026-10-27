@@ -260,7 +260,7 @@ If a phase or species name / abbreviation does not appear on the list below, ple
 | https://www.mindat.org/min-4430.html
 |-
 | Eskolaite
-| Ask
+| Esk
 | esk
 | Eskolaite
 | https://www.mindat.org/min-1411.html
